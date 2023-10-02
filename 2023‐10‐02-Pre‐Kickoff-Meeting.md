@@ -21,6 +21,7 @@ Deniz
   - Created WhatsApp group and Discord server
   - Discussed how to track commits with plug-ins (commitizen, pre-commit)
   - Deployment might be on GCP or Azure (agreement with university)
+  - Will try out Agile framework - Scrum
 - **Action Items:**
   - Figure out deployment model and pricing by 9 October Monday (Sadık - Caner)
   - Create and document custom issue labels by 9 October Monday (Everyone)
