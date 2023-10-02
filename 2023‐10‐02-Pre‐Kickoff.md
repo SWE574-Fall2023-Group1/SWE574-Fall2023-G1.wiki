@@ -10,6 +10,7 @@ Pre-kickoff meeting, form group and figure out communication lines, initialize p
 - Created GitHub organization + repository
 - Group introduction, discussed skills and weaknesses
 - Created wiki and meeting notes
+- Created WhatsApp group and Discord server
 #### Action Items:
 #### Note Taker:
 Deniz
