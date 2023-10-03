@@ -3,13 +3,7 @@
 - **Modality:**
 Face-to-face, BM A2
 - **Participants:**
-  - Deniz
-  - Caner
-  - Sadık
-  - Oğuz
-  - Ayhan
-  - Mert
-  - (Aykut absent)
+Deniz, Caner, Sadık, Oğuz, Ayhan, Mert. (Aykut absent, attended via whatsapp group chat)
 - **Agenda:**
 Pre-kickoff meeting, form group and figure out communication lines, initialize project tools
 - **Note Taker:**
@@ -22,6 +16,6 @@ Deniz
   - Discussed how to track commits with plug-ins (commitizen, pre-commit)
   - Deployment might be on GCP or Azure (agreement with university)
   - Will try out Agile framework - Scrum
-- **Action Items:**
+- **Action Items:** [Milestone#1: Week-01-2023.10.09](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/milestone/1)
   - Figure out deployment model and pricing by 9 October Monday (Sadık - Caner)
   - Create and document custom issue labels by 9 October Monday (Everyone)
