@@ -9,7 +9,7 @@ Pre-kickoff meeting, form group and figure out communication lines, initialize p
 - **Note Taker:**
 Deniz
 - **Discussion & Progress:**
-  - Created GitHub organization + repository
+  - Created GitHub [organization](https://github.com/SWE574-Fall2023-Group1) + [repository](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1)
   - Group introduction, discussed skills and weaknesses
   - Created wiki and meeting notes
   - Created WhatsApp group and Discord server
