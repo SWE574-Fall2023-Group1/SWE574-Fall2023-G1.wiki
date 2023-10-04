@@ -16,6 +16,6 @@ Deniz
   - Discussed how to track commits with tools (such as commitizen, pre-commit, etc)
   - Deployment might be on GCP or Azure (agreement with university)
   - Will try out Agile framework - Scrum
-- **Action Items:** [Milestone#1: Week-01-2023.10.09](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/milestone/1)
+- **Action Items:**
   - Figure out deployment model and pricing by 9 October Monday (Sadık - Caner)
   - Create and document custom issue labels by 9 October Monday (Everyone)
