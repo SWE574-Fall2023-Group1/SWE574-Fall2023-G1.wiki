@@ -18,3 +18,4 @@ Deniz
   - Ask professor for clarification on milestones next lecture (Everyone)
   - Figure out deployment model and pricing (Everyone)
   - Create custom sidebar and footer for wiki by 9 October (Deniz)
+  - Start opening issues (Everyone)
