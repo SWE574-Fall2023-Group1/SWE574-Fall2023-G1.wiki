@@ -9,6 +9,9 @@ Pre-kickoff meeting 2, figure out issue labels and project tools
 - **Note Taker:** 
 Deniz
 - **Discussion & Progress:**
-  - hello
+  - Created custom issue labels
+  - Figured out milestone and project structure
+  - Added new pages to wiki
 - **Action Items:**
-  - hello
+  - Ask professor for clarification on milestones next lecture (Everyone)
+  - Figure out deployment model and pricing (Everyone)
