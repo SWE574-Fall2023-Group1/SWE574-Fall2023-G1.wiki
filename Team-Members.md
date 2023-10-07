@@ -1,0 +1,7 @@
+- Sadık Kuzu
+- Ayhan Çavdar
+- Kemal Caner Ertam
+- Deniz Baran Aslan
+- Aykut Kantaş
+- Mert Aydın
+- Oğuzcan Senna
