@@ -14,6 +14,7 @@ Deniz
   - Added new pages to wiki
   - Started using teams feature
   - Discussed issue formatting
+  - Opened and formatted first issue using project 🎉 
 - **Action Items:**
   - Ask professor for clarification on milestones next lecture (Everyone)
   - Figure out deployment model and pricing (Everyone)
