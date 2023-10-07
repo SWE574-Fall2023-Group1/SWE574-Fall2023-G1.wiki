@@ -3,7 +3,7 @@
 - **Modality:** 
 Discord
 - **Participants:** 
-Sadık, Deniz
+Sadık, Deniz, Mert, Aykut, Ayhan
 - **Agenda:** 
 Pre-kickoff meeting 2, figure out issue labels and project tools
 - **Note Taker:** 
