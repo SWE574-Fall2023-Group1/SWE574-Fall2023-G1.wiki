@@ -12,6 +12,7 @@ Deniz
   - Created custom issue labels
   - Figured out milestone and project structure
   - Added new pages to wiki
+  - Started using teams feature
 - **Action Items:**
   - Ask professor for clarification on milestones next lecture (Everyone)
   - Figure out deployment model and pricing (Everyone)
