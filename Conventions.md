@@ -64,6 +64,10 @@ Remember to:
 
 [Example](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9010%E2%80%9002-Pre%E2%80%90Kickoff-Meeting)
 
+## Requirement Specification
+
+TBA
+
 ## Commits
 
 TBA
