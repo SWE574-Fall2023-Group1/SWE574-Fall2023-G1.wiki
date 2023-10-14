@@ -1,7 +1,7 @@
-- Sadık Kuzu
-- Ayhan Çavdar
-- Kemal Caner Ertam
-- Deniz Baran Aslan
-- Aykut Kantaş
-- Mert Aydın
-- Oğuzcan Senna
+- [Ayhan Çavdar](https://github.com/ayhncvdr)
+- [Aykut Kantaş](https://github.com/aykutkantas)
+- [Deniz Baran Aslan](https://github.com/dbaslan)
+- [Kemal Caner Ertam](https://github.com/ckertam)
+- [Mert Aydın](https://github.com/mert-aydin)
+- [Oğuz Senna](https://github.com/oguzsenna)
+- [Sadık Kuzu](https://github.com/sadikkuzu)
