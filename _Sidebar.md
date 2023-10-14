@@ -16,23 +16,23 @@
 * [Sadık Kuzu](https://github.com/sadikkuzu)
 
 ## Team Distribution
-# Mobile
+### Mobile
 * [Mert Aydın](https://github.com/mert-aydin)
 * [Ayhan Çavdar](https://github.com/ayhncvdr)
 * [Sadık Kuzu](https://github.com/sadikkuzu)
 
-# Frontend
+### Frontend
 * [Deniz Baran Aslan](https://github.com/dbaslan)
 * [Oğuz Senna](https://github.com/oguzsenna)
 * [Aykut Kantaş](https://github.com/aykutkantas)
 
-# Backend
+### Backend
 * [Mert Aydın](https://github.com/mert-aydin)
 * [Ayhan Çavdar](https://github.com/ayhncvdr)
 * [Sadık Kuzu](https://github.com/sadikkuzu)
 * [Kemal Caner Ertam](https://github.com/ckertam)
 
-# DevOps 
+### DevOps 
 * [Sadık Kuzu](https://github.com/sadikkuzu)
 * [Kemal Caner Ertam](https://github.com/ckertam)
 
