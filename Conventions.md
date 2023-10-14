@@ -13,8 +13,7 @@ Always include the following infotmation: what, how, why, who, when
 
 Remember to create and label issues before working on any task. DO NOT create or assign issues AFTER the fact.
 
-Example:
-TBA
+[Example](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/issues/1)
 
 ## Issue Management
 
@@ -37,9 +36,33 @@ The issues will be managed through both the GithHub issue manager and the GithHu
   1. Close with comment
   1. Move to done
 
+See [Kanban board](https://github.com/orgs/SWE574-Fall2023-Group1/projects/1/views/1)
+
 ## Meeting Notes
 
-TBA
+All meetings will have a dedicated note-taker, and the notes will be published on the wiki using the following format:
+
+- **Time:** Date and Time
+- **Modality:** Face-to-face, Discord, WhatsApp
+- **Participants:** List of names
+- **Agenda:** Purpose of meeting, what will be addressed
+- **Note Taker:** Name
+- **Discussion & Progress:**
+  1. Thing that was done 1
+  2. Thing that was done 2
+  3. etc.
+- **Action Items:**
+  1. Thing to be done 1 + deadline + assignee
+  2. Thing to be done 2 + deadline + assignee
+  3. etc.
+
+Remember to:
+- Avoid using vague terms like "everyone"
+- Open issues for action items
+- Include due dates and assignees for action items
+- Be brief and concise, don't use long or vague sentences
+
+[Example](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9010%E2%80%9002-Pre%E2%80%90Kickoff-Meeting)
 
 ## Commits
 
