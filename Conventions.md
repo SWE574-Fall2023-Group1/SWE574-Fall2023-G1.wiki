@@ -66,7 +66,16 @@ Remember to:
 
 ## Requirement Specification
 
-TBA
+Requirements will be specified using EARS patterns:
+- **Ubiquitous**: The sysem shall X.
+- **Event-Driven**: When the user X, the system shall Y.
+- **Unwanted Behavior**: If the user X, the system shall Y.
+- **State-Driven**: While the user X, the system shall Y.
+- **Optional**: Where the user X, the system shall Y.
+
+Remember to keep the requirements well-formed, atomic and verifiable. Separate functional and non-functional requirements.
+
+Example: The system shall display post location on a map.
 
 ## Commits
 
