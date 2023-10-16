@@ -7,7 +7,7 @@ Sadık, Deniz, Mert, Aykut, Ayhan, Oğuz, Caner
 - **Agenda:** 
 Post-Kickoff meeting, determine first milestone and start building application
 - **Note Taker:** 
-Deniz
+Oğuz, Deniz
 - **Discussion & Progress:**
   1. 
 
