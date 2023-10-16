@@ -28,8 +28,9 @@
 * [Sadık Kuzu](https://github.com/sadikkuzu)
 * [Kemal Caner Ertam](https://github.com/ckertam)
 
-## Research
-* [General Research Notes](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Research-Notes)
+## Knowledge Base
+* [Documents](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Documents)
+* [Research Notes](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Research-Notes)
 
 ## Meeting Notes
 ### General Meetings
