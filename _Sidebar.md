@@ -8,21 +8,10 @@
 
 ## Team Distribution
 * [Team Members](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Team-Members)
-### Mobile
-* [Mert Aydın](https://github.com/mert-aydin)
-* [Ayhan Çavdar](https://github.com/ayhncvdr)
-* [Sadık Kuzu](https://github.com/sadikkuzu)
-
-### Frontend
-* [Deniz Baran Aslan](https://github.com/dbaslan)
-* [Oğuz Senna](https://github.com/oguzsenna)
-* [Aykut Kantaş](https://github.com/aykutkantas)
 * [Backend Team](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Backend-Team)
-
-
-### DevOps 
+* [DevOps Team](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/DevOps-Team)
 * [Sadık Kuzu](https://github.com/sadikkuzu)
-* [Kemal Caner Ertam](https://github.com/ckertam)
+* [Oğuz Senna](https://github.com/oguzsenna)
 
 ## Knowledge Base
 * [Documents](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Documents)
