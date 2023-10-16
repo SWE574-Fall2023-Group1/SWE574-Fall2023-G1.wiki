@@ -1,6 +1,5 @@
 ## Project
 * [Home](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki)
-* [Team Members](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Team-Members)
 * [Issue Labels](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Issue-Labels)
 * [Conventions](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Conventions)
 * [Requirements](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Requirements)
@@ -8,6 +7,7 @@
 * [Mockups & Storyboards](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Mockups-and-Storyboards)
 
 ## Team Distribution
+* [Team Members](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Team-Members)
 ### Mobile
 * [Mert Aydın](https://github.com/mert-aydin)
 * [Ayhan Çavdar](https://github.com/ayhncvdr)
