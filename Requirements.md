@@ -36,7 +36,7 @@ The following are a list of functional and non-functional requirements that spec
 | F-32 | The search page will allow the user to filter posts by tag.                                                                                                | <ul><li>[ ] </li> |
 | F-33 | The search page shall sort results by title, date and location. | <ul><li>[ ] </li> |
 | F-34 | The system shall only allow new posts with title, text, date and location information.                                                                                                          | <ul><li>[ ] </li> |
-| F-35 | The system shall allow time entry in the form of decade, year, season, specific date and interval. ate information can consist of year and season as time info.                                                                                  | <ul><li>[ ] </li> |
+| F-35 | The system shall allow time entry in the form of decade, year, season, specific date and interval. Date information can consist of year and season as time info.                                                                                  | <ul><li>[ ] </li> |
 | F-36 | The system shall require title, text, location and time for each new post.                                                                                                                        | <ul><li>[ ] </li> |
 | F-37 | The system shall allow users to add tags to their posts.                                                                                                               | <ul><li>[ ] </li> |
 | F-38 | The system shall allow users to attach photos to their posts.                                                                                                          | <ul><li>[ ] </li> |
