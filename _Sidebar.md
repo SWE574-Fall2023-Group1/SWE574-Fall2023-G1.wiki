@@ -17,12 +17,8 @@
 * [Deniz Baran Aslan](https://github.com/dbaslan)
 * [Oğuz Senna](https://github.com/oguzsenna)
 * [Aykut Kantaş](https://github.com/aykutkantas)
+* [Backend Team](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Backend-Team)
 
-### Backend
-* [Mert Aydın](https://github.com/mert-aydin)
-* [Ayhan Çavdar](https://github.com/ayhncvdr)
-* [Sadık Kuzu](https://github.com/sadikkuzu)
-* [Kemal Caner Ertam](https://github.com/ckertam)
 
 ### DevOps 
 * [Sadık Kuzu](https://github.com/sadikkuzu)
