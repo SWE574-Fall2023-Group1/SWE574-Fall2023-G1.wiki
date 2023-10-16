@@ -7,10 +7,10 @@
 * [Mockups & Storyboards](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Mockups-and-Storyboards)
 
 ## Team Distribution
-* [Team Members](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Team-Members)
+* [Members](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Team-Members)
 * [Backend Team](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Backend-Team)
 * [Frontend Team](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Frontend-Team)
-* [Oğuz Senna](https://github.com/oguzsenna)
+* [Mobile Team](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Mobile-Team)
 * [DevOps Team](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/DevOps-Team)
 
 ## Knowledge Base
