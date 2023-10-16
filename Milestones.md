@@ -1,8 +1,14 @@
 ### Milestone 1
 
-Due Date:
+Due Date: 30 October 2023 Monday (Presentation)
 
-TBA
+Deliverables:
+
+- Login
+- Signup
+- Logout
+- Feed - Homepage
+- Profile Page
 
 ### Milestone 2
 
