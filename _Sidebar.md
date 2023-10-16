@@ -9,9 +9,9 @@
 ## Team Distribution
 * [Team Members](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Team-Members)
 * [Backend Team](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Backend-Team)
-* [DevOps Team](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/DevOps-Team)
-* [Sadık Kuzu](https://github.com/sadikkuzu)
+* [Frontend Team](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Frontend-Team)
 * [Oğuz Senna](https://github.com/oguzsenna)
+* [DevOps Team](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/DevOps-Team)
 
 ## Knowledge Base
 * [Documents](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Documents)
