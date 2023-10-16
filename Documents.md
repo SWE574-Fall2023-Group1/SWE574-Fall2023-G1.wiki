@@ -1,1 +1,1 @@
-TBA
+- [Course Syllabus](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/blob/main/Documents/SWE574-2023-Fall-Syllabus.pdf)
