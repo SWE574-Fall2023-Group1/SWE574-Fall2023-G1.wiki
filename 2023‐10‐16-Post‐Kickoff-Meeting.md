@@ -1,7 +1,7 @@
 - **Time:**
 2023-10-16 Monday 19:00
 - **Modality:** 
-Face-to-Face, BM2
+Face-to-Face, BM A2
 - **Participants:** 
 Sadık, Deniz, Mert, Aykut, Ayhan, Oğuz, Caner
 - **Agenda:** 
