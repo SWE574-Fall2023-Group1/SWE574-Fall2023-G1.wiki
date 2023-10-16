@@ -2,4 +2,6 @@ The mobile team is responsible for developing the mobile application.
 
 Members:
 
-* [Aykut Kantaş](https://github.com/aykutkantas)
+* [Ayhan Çavdar](https://github.com/ayhncvdr)
+* [Mert Aydın](https://github.com/mert-aydin)
+* [Sadık Kuzu](https://github.com/sadikkuzu)
