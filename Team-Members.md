@@ -8,18 +8,11 @@
 
 
 ### Backend Team
-* [Mert Aydın](https://github.com/mert-aydin)
-* [Ayhan Çavdar](https://github.com/ayhncvdr)
-* [Sadık Kuzu](https://github.com/sadikkuzu)
-* [Kemal Caner Ertam](https://github.com/ckertam)
+Mert Aydın, Ayhan Çavdar, Sadık Kuzu, Kemal Caner Ertam
 ### Frontend Team
-* [Deniz Baran Aslan](https://github.com/dbaslan)
-* [Oğuz Senna](https://github.com/oguzsenna)
-* [Aykut Kantaş](https://github.com/aykutkantas)
-### Mobile Team
+Deniz Baran Aslan, Oğuz Senna, Aykut Kantaş
 * [Mert Aydın](https://github.com/mert-aydin)
 * [Ayhan Çavdar](https://github.com/ayhncvdr)
 * [Sadık Kuzu](https://github.com/sadikkuzu)
 ### DevOps Team
-* [Sadık Kuzu](https://github.com/sadikkuzu)
-* [Kemal Caner Ertam](https://github.com/ckertam)
+* [Sadık KuzuKemal Caner Ertam
