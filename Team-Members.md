@@ -11,8 +11,7 @@
 Mert Aydın, Ayhan Çavdar, Sadık Kuzu, Kemal Caner Ertam
 ### Frontend Team
 Deniz Baran Aslan, Oğuz Senna, Aykut Kantaş
-* [Mert Aydın](https://github.com/mert-aydin)
-* [Ayhan Çavdar](https://github.com/ayhncvdr)
-* [Sadık Kuzu](https://github.com/sadikkuzu)
+### Mobile Team
+Mert Aydın, Ayhan Çavdar, Sadık Kuzu
 ### DevOps Team
-* [Sadık KuzuKemal Caner Ertam
+Sadık Kuzu, Kemal Caner Ertam
