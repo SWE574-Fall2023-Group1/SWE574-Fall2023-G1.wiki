@@ -9,8 +9,6 @@ Regular progress meeting, discuss progress and goals for first milestone
 - **Note Taker:** 
 Deniz
 - **Discussion & Progress:**
-  1. Milestone coverages are discussed and determined.
-
+  1. 
 - **Action Items:**
-  1. Mock-up desings of mobile app will be started.
-
+  1. 
