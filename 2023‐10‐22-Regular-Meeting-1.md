@@ -9,6 +9,6 @@ Regular progress meeting, discuss progress and goals for first milestone
 - **Note Taker:** 
 Deniz
 - **Discussion & Progress:**
-  1. 
+  1. Reported progress on backend, frontend and mobile development for first milestone
 - **Action Items:**
   1. 
