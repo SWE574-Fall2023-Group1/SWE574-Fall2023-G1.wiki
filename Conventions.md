@@ -81,6 +81,6 @@ Example: The system shall display post location on a map.
 
 TBA
 
-## Branch Naming
+## Branching & Pull Requests
 
 TBA
