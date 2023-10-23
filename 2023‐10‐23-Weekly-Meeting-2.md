@@ -9,10 +9,11 @@ Class meeting, get feedback from professor for first milestone
 - **Note Taker:** 
 Deniz
 - **Discussion & Progress:**
-  1. Reported progress on backend, frontend and mobile development for first milestone
-  2. Discussed commit messages and branch naming
-  3. Decided to start holding team meetings on need basis
+  1. Recieved feedback from professor about requirements and milestone deliverables.
+  2. Decided on user scenario for first milestone presentation.
+  3. Decided to include story creation and story screen in milestone 1 deliverables.
 - **Action Items:**
-  1. Write down commit and branch naming rules under conventions in wiki by 30 October (Sadık - Deniz)
-  2. Work on Figma designs and add mockups to wiki by 23 October (Frontend Team)
-  3. Implement features for Milestone 1 by 30 October (Backend Team - Mobile Team)
+  1. Everybody will star and follow the repo, read the wiki, go over the requirements and agree on the plan by 30 October.
+  2. Arrange first frontend meeting by 30 October (Frontend Team)
+  3. Adjust milestone 1 to include deliverables mentioned by professor by 30 October (Deniz)
+  4. Ask professor to share milestone report on Discord by 25 October
