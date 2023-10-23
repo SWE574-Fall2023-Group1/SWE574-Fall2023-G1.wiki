@@ -1,7 +1,7 @@
 - **Time:**
 2023-10-23 Monday 19:00
 - **Modality:** 
-Discord
+Face-to-Face BM A2
 - **Participants:** 
 Sadık, Deniz, Mert, Aykut, Oğuz, Caner
 - **Agenda:** 
