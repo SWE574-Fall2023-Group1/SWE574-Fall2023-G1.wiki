@@ -17,3 +17,4 @@ Deniz
   2. Arrange first frontend meeting by 30 October (Frontend Team)
   3. Adjust milestone 1 to include deliverables mentioned by professor by 30 October (Deniz)
   4. Ask professor to share milestone report on Discord by 25 October
+  5. Create user scenario for first milestone presentation by 30 October (Oğuz, Deniz, Aykut)
