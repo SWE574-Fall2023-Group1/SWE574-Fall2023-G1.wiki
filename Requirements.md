@@ -86,7 +86,6 @@ The following are a list of functional and non-functional requirements that spec
 | NF-8 | The system shall perform without failure in 98% of post entries for three weeks.                                                                | <ul><li>[ ] </li> |
 | NF-9 | The mean time to restore the system (MTTRS) following a post entry failure shall not be greater than 5 minutes.                                    | <ul><li>[ ] </li> |
 | NF-10 | The error rate of creating a new post shall not exceed 10%.                                                                                        | <ul><li>[ ] </li> |
-| NF-11 | The system shall have dark mode support.                                                                                                           | <ul><li>[ ] </li> |
 
 ### Stretch Goals
 
