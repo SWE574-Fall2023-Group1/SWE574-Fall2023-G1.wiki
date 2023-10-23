@@ -1,20 +1,25 @@
 The issue manager makes use of the following labels.
 
 ### Priority
-- [pri: high](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/labels/pri%3A%20high)
+- [p:high](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/labels/p%3Ahigh)
 Address ASAP
-- [pri: low](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/labels/pri%3A%20low)
-No need to address
-- [pri: mid](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/labels/pri%3A%20mid)
+- [p:mid](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/labels/p%3Amid)
 Address eventually
+- [p:low](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/labels/p%3Alow)
+No need to address
+
 
 ### Content
 - [backend](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/labels/backend)
 Relating to backend
 - [bug](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/labels/bug)
 Something isn't working
+- [decision](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/labels/decision)
+Group must decide on action
 - [deployment](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/labels/deployment)
 Relating to deployment
+- [discussion](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/labels/discussion)
+The group must discuss this issue
 - [documentation](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/labels/documentation)
 Improvements or additions to documentation
 - [duplicate](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/labels/duplicate)
@@ -27,6 +32,8 @@ Relating to frontend
 not related to coding or documentetion
 - [mobile](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/labels/mobile)
 Relating to mobile
+- [planning](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/labels/planning)
+Issue must be planned with due dates
 - [question](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/labels/question)
 Further information is requested
 - [testing](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/labels/testing)
