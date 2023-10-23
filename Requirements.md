@@ -8,9 +8,13 @@ The following are a list of functional and non-functional requirements that spec
 
 **F:** Functional Requirement 
 
-**System:** System of our application
+**S:** Stretch goal: nice-to-have feature
 
-**User:** User of our system
+**System:** The application (web and mobile)
+
+**Activity:** Likes, follows and new memories by a user
+
+**Memory:** A post on the platform that recounts a specific memory with time and location
 
 
 ### Functional Requirements
@@ -83,3 +87,15 @@ The following are a list of functional and non-functional requirements that spec
 | NF-9 | The mean time to restore the system (MTTRS) following a post entry failure shall not be greater than 5 minutes.                                    | <ul><li>[ ] </li> |
 | NF-10 | The error rate of creating a new post shall not exceed 10%.                                                                                        | <ul><li>[ ] </li> |
 | NF-11 | The system shall have dark mode support.                                                                                                           | <ul><li>[ ] </li> |
+
+### Stretch Goals
+
+These are "nice to have" requirements that will be implemented if all the other requirements are met beforehand.
+
+| NO   | REQUIREMENT                                                                                                                                        | STATE             |
+|------|----------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|
+| S-1  | The system shall allow users to share posted memories through e-mail.                                                                       | <ul><li>[ ] </li> |
+| S-2  | The system shall allow users to reblog other users' memories.                                                                          | <ul><li>[ ] </li> |
+| S-3 | The system shall provide text to speech support for accessibility                                                   | <ul><li>[ ] </li> |
+| S-4 | The system shall provide high contrast text for accessibility                                                                                               | <ul><li>[ ] </li> |
+| S-5 | The system shall have dark mode support.                                                                                                           | <ul><li>[ ] </li> |
