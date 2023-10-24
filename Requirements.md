@@ -1,20 +1,21 @@
-The following are a list of functional and non-functional requirements that specify the application. Note that these are subject to change at this stage.
+The following are a list of functional and non-functional requirements that specify the application, including a glossary that defines important terminology. Note that these are subject to change at this stage.
 
 
- **Glossary**
+###  Glossary
 
+- **F:** Functional Requirement 
 
-**NF:** Non-Functional Requirement
+- **NF:** Non-Functional Requirement
 
-**F:** Functional Requirement 
+- **S:** Stretch Goal: nice-to-have feature that will be implemented if time allows
 
-**S:** Stretch goal: nice-to-have feature
+- **System:** The application built by the team (web and mobile)
 
-**System:** The application (web and mobile)
+- **Member:** Users registered on the system
 
-**Activity:** Likes, follows and new memories by a user
+- **Activity:** Likes, follows and new memories by a member
 
-**Memory:** A post on the platform that recounts a specific memory with time and location
+- **Memory:** A post made on the system that recounts a specific memory with time and location
 
 
 ### Functional Requirements
