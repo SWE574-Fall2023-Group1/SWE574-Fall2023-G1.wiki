@@ -2,22 +2,32 @@
 
 Due Date: 30 October 2023 Monday (Presentation)
 
-Deliverables:
+#### Deliverables
 
-- [ ] Login
-- [ ] Signup
-- [ ] Logout
-- [ ] Feed - Homepage
-- [ ] Profile Page
-- [ ] Milestone 1 Report 
-- [ ] Slideshow & Presentation Materials
+  ###### Features:
+  - [ ] Login
+  - [ ] Signup
+  - [ ] Logout
+  - [ ] Feed - Homepage
+  - [ ] Profile Page (Web only)
+  - [ ] Memory Creation (Web only)
+  - [ ] Memory Viewing
+  ###### Content:
+  - [ ] Milestone 1 Report 
+  - [ ] Presentation Materials
+  - [ ] Requirements
+  - [ ] User Stories
+  - [ ] Mockups (Mobile and Web)
+  - [ ] Conventions
 
+---
 ### Milestone 2
 
 Due Date:
 
 TBA
 
+---
 ### Milestone 3 (Final)
 
 Due Date:
