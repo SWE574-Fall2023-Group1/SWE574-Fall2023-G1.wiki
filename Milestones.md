@@ -13,6 +13,7 @@ Due Date: 30 October 2023 Monday (Presentation)
   - [ ] Memory Creation (Web only)
   - [ ] Memory Viewing
   ###### Content:
+  - [ ] Web and Mobile App up and running
   - [ ] Milestone 1 Report 
   - [ ] Presentation Materials
   - [ ] Requirements
