@@ -94,8 +94,10 @@ These are "nice to have" requirements that will be implemented if all the other 
 
 | NO   | REQUIREMENT                                                                                                                                        | STATE             |
 |------|----------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|
-| S-1  | The system shall allow users to share posted memories through e-mail.                                                                       | <ul><li>[ ] </li> |
-| S-2  | The system shall allow users to reblog other users' memories.                                                                          | <ul><li>[ ] </li> |
-| S-3 | The system shall provide text to speech support for accessibility                                                   | <ul><li>[ ] </li> |
-| S-4 | The system shall provide high contrast text for accessibility                                                                                               | <ul><li>[ ] </li> |
-| S-5 | The system shall have dark mode support.                                                                                                           | <ul><li>[ ] </li> |
+| **S-1**  | **Functional**                                                                       | <ul><li>[ ] </li> |
+| S-1.1  | The system shall allow users to share posted memories through e-mail.                                                                       | <ul><li>[ ] </li> |
+| S-1.2  | The system shall allow users to reblog other users' memories.                                                                          | <ul><li>[ ] </li> |
+| **S-2**  | **Non-Functional**                                                                       | <ul><li>[ ] </li> |
+| S-2.1 | The system shall provide text to speech support for accessibility                                                   | <ul><li>[ ] </li> |
+| S-2.2 | The system shall provide high contrast text for accessibility                                                                                               | <ul><li>[ ] </li> |
+| S-2.3 | The system shall have dark mode support.                                                                                                           | <ul><li>[ ] </li> |
