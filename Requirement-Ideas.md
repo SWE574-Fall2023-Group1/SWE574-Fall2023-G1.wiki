@@ -14,7 +14,7 @@ En alta stretch goal - nice to have requirements ekle
 Interface / UI ile ilgili her şeyi silin, sadece fonksiyonlar kalsın
 HOW değil WHAT sorusunu yanıtlasın functional requirementlar
 
-son dersten notlar: 
+**son dersten notlar: **
 
 *how'ları çıkaralım what'lar kalsın. 
 
