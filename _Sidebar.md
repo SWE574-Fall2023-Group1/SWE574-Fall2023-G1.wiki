@@ -14,7 +14,7 @@
 * [Mobile Team](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Mobile-Team)
 * [DevOps Team](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/DevOps-Team)
 
-## Deliverables
+## [Deliverables](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Deliverables)
 * Milestone 1 (TBA)
 
 ## Knowledge Base
