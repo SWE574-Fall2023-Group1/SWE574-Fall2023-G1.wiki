@@ -13,3 +13,10 @@ En alta stretch goal - nice to have requirements ekle
 
 Interface / UI ile ilgili her şeyi silin, sadece fonksiyonlar kalsın
 HOW değil WHAT sorusunu yanıtlasın functional requirementlar
+
+son dersten notlar: 
+*how'ları çıkaralım what'lar kalsın. 
+*tanımlamalar ve ifadeler net olmalı --> user tanımı net olmalı, örneğin user=registered people, unregistered people için farklı bir ifade kullanılmalı gibi 
+*bazı yerlerde post bazı yerlerde story demişiz tekilleştirmeliyiz. 
+*time resolution'lar glossary'de olsun. story time nedir vs. 
+*Function'lardaki kriterler (ne gerektiği) yazılmalı örneğin; register'da username, email, password olmalı gibi.
