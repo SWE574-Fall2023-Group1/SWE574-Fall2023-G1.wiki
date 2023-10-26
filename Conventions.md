@@ -79,6 +79,9 @@ Example: The system shall display post location on a map.
 
 ## Commits
 
+Commits should be atomic and they should be related to at least one issue.
+Commit messages should be like that:
+
 ### For main repo
 
 ```
@@ -127,4 +130,9 @@ https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/issues/36#issuecomm
 
 ## Pull Requests
 
-TBA
+Pull requests should
+
+* have at least one reviewer
+* have at least one assignee
+* be reviewed by its reviwer(s).
+* be merged by its assignee(s).
