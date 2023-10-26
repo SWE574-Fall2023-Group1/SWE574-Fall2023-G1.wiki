@@ -28,6 +28,7 @@
 * [2023-10-23 Weekly Meeting 2](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9010%E2%80%9023-Weekly-Meeting-2)
 ### Backend Meetings
 ### Frontend Meetings
+* [2023-10-26 Frontend Meeting 1](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9010%E2%80%9026-Frontend-Meeting-1)
 ### Mobile Meetings
 * [2023‐10‐25 Mobile Team Meeting 1](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9010%E2%80%9025-Mobile-Team-Meeting-1)
 ### DevOps Meetings
