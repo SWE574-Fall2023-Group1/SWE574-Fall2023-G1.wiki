@@ -132,7 +132,7 @@ https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/issues/36#issuecomm
 
 Pull requests should
 
-* have at least one reviewer
-* have at least one assignee
+* have at least one reviewer.
+* have at least one assignee.
 * be reviewed by its reviwer(s).
 * be merged by its assignee(s).
