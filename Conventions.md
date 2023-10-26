@@ -82,7 +82,7 @@ Example: The system shall display post location on a map.
 ### For main repo
 
 ```
-Imperative commit message #issue_number
+Imperative commit message #ISSUENUMBER
 ```
 
 [Example](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/commit/5a8df713a5c170cdb73fb634ec175c938f91a4b5):
@@ -94,7 +94,7 @@ Improve app description in preview mode #25
 ### For mobile repo
 
 ```
-[Task] Imperative commmit message #issue_number
+[TASK] Imperative commmit message #ISSUENUMBER
 ```
 
 [Example](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1-mobile/commit/da74e7a0e68ea1b280027cad86e3bbcad676a392):
@@ -109,6 +109,17 @@ Reference: https://cbea.ms/git-commit/
 
 All code related issues should have their own branches.
 
+```
+feature/ISSUENUMBER-TASK
+```
+
+[Example](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/tree/feature/36-overall-code-refinement):
+
+```
+feature/36-overall-code-refinement
+```
+
+### How to create a branch inside an issue
 
 ![image](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/assets/23168063/29a9d033-84ef-4be9-9b38-7e2f4dc0a22d)
 
