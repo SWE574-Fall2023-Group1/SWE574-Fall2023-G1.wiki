@@ -79,7 +79,7 @@ Example: The system shall display post location on a map.
 
 ## Commits
 
-Commits should be atomic and they should be related to at least one issue.
+Commits should be atomic and they should be related to at least one issue.<br/>
 Commit messages should be like that:
 
 ### For main repo
