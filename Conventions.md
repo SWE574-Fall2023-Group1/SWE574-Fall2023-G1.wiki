@@ -79,8 +79,41 @@ Example: The system shall display post location on a map.
 
 ## Commits
 
-TBA
+### For main repo
 
-## Branching & Pull Requests
+```
+Imperative commit message #issue_number
+```
+
+[Example](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/commit/5a8df713a5c170cdb73fb634ec175c938f91a4b5):
+
+```
+Improve app description in preview mode #25
+```
+
+### For mobile repo
+
+```
+[Task] Imperative commmit message #issue_number
+```
+
+[Example](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1-mobile/commit/da74e7a0e68ea1b280027cad86e3bbcad676a392):
+
+```
+[Pipeline] Add java distribution info for build action #12
+```
+
+Reference: https://cbea.ms/git-commit/
+
+## Branching
+
+All code related issues should have their own branches.
+
+
+![image](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/assets/23168063/29a9d033-84ef-4be9-9b38-7e2f4dc0a22d)
+
+https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/issues/36#issuecomment-1774143383
+
+## Pull Requests
 
 TBA
