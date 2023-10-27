@@ -17,8 +17,10 @@ The following are a list of functional and non-functional requirements that spec
 
 - **Memory:** A post made on the system that recounts a specific memory with time and location
 
+- **Memory Date:** The date at which the recounted memory took place (can be in form of exact time, exact date, year, decade and season)
 
-### Functional Requirements
+- **Creation Date:** The exact time and date at which a member created the memory
+
 | NO   | REQUIREMENT                                                                                                                                        | STATE             |
 |------|----------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|
 | **F-1** | **Sign up / Login Requirements**| <ul><li>[ ] </li> |
