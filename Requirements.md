@@ -36,9 +36,9 @@ The following are a list of functional and non-functional requirements that spec
 | F-2.3 | The system shall allow time entry in the form of decade, year, season, specific date and interval. Date information can consist of year and season as time info.                                                                                  | <ul><li>[ ] </li> |
 | F-2.4 | The system shall allow members to add tags to their memories.                                                                                                               | <ul><li>[ ] </li> |
 | F-2.5 | The system shall allow members to attach photos to their memories.                                                                                                          | <ul><li>[ ] </li> |
-| F-2.6 | The system shall allow the member to like a memory.                                                                         | <ul><li>[ ] </li> |
-| F-2.7 | The system shall allow the member to unlike a memory.                                              | <ul><li>[ ] </li> |
-| F-2.8 | The system shall allow the members to edit their memories’ text content.                                                                 | <ul><li>[ ] </li> |
+| F-2.6 | The system shall allow members to like a memory.                                                                         | <ul><li>[ ] </li> |
+| F-2.7 | The system shall allow members to unlike a memory.                                              | <ul><li>[ ] </li> |
+| F-2.8 | The system shall allow members to edit their memories’ text content.                                                                 | <ul><li>[ ] </li> |
 | F-2.9  | The system shall allow members to comment on memories.                                                                                        | <ul><li>[ ] </li> |
 | F-2.10 | The system shall allow members to view memories individually.| <ul><li>[ ] </li> |
 | F-2.11 | The system shall recommend memories to members based on their activity.                                                                                                   | <ul><li>[ ] </li> |
