@@ -13,6 +13,8 @@ The following are a list of functional and non-functional requirements that spec
 
 - **Member:** Users registered on the system
 
+- **New Member:** Users not registered on the system yet but willing to register
+
 - **Activity:** Likes, follows and new memories by a member
 
 - **Memory:** A post made on the system that recounts a specific memory with time and location
