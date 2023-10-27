@@ -21,6 +21,10 @@ The following are a list of functional and non-functional requirements that spec
 
 - **Creation Date:** The exact time and date at which a member created the memory
 
+---
+
+###  Functional Requirements
+
 | NO   | REQUIREMENT                                                                                                                                        | STATE             |
 |------|----------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|
 | **F-1** | **Sign up / Login Requirements**| <ul><li>[ ] </li> |
@@ -69,6 +73,7 @@ The following are a list of functional and non-functional requirements that spec
 | F-5.14 | The search function shall sort results by creation date. | <ul><li>[ ] </li> |
 | F-5.15 | The search function shall sort results by location. | <ul><li>[ ] </li> |
 
+---
 
 ### Non-Functional Requirements
 | NO   | REQUIREMENT                                                                                                                                        | STATE             |
@@ -83,6 +88,8 @@ The following are a list of functional and non-functional requirements that spec
 | NF-8 | The system shall perform without failure in 98% of memory entries for three weeks.                                                                | <ul><li>[ ] </li> |
 | NF-9 | The mean time to restore the system (MTTRS) following a memory entry failure shall not be greater than 5 minutes.                                    | <ul><li>[ ] </li> |
 | NF-10 | The error rate of creating a new memory shall not exceed 10%.                                                                                        | <ul><li>[ ] </li> |
+
+---
 
 ### Stretch Goals
 
