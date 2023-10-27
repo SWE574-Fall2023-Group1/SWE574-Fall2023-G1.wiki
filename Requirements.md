@@ -19,7 +19,7 @@ The following are a list of functional and non-functional requirements that spec
 
 - **Memory Date:** The date at which the recounted memory took place (can be in form of exact time, exact date, year, decade and season)
 
-- **Creation Date:** The exact time and date at which a member created the memory
+- **Creation Date:** The exact time and date at which a member posted the memory on the system
 
 ---
 
