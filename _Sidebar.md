@@ -27,7 +27,7 @@
 * [Documents](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Documents)
 * [Research Notes](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Research-Notes)
 
-## Meeting Notes
+## [Meeting Notes](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Meeting-Notes)
 ### General Meetings
 * [2023‐10‐02 Pre‐Kickoff Meeting](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9010%E2%80%9002-Pre%E2%80%90Kickoff-Meeting)
 * [2023‐10‐07 Pre‐Kickoff Meeting 2](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9010%E2%80%9007-Pre%E2%80%90Kickoff-Meeting-2)
