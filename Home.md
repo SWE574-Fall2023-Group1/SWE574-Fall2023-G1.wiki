@@ -6,16 +6,21 @@ All the repositories and related resources can be accessed through the [organiza
 
 # Contents
 
-## Project
+## [Project](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki)
 * [Home](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki)
-* [Issue Labels](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Issue-Labels)
 * [Conventions](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Conventions)
-* [Requirements](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Requirements)
+* [Communication Plan](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Communication-Plan)
+* [Project Plan](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Project-Plan)
+* [Issue Labels](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Issue-Labels)
 * [Milestones](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Milestones)
+
+## [Design & Specifications](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki)
+* [Requirements](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Requirements)
 * [Mockups & Storyboards](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Mockups-and-Storyboards)
 * [User Scenarios](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/User-Scenarios)
+* [Diagrams](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Diagrams)
 
-## Team Distribution
+## [Team Distribution](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Team-Members)
 * [Members](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Team-Members)
 * [Backend Team](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Backend-Team)
 * [Frontend Team](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Frontend-Team)
@@ -43,3 +48,4 @@ All the repositories and related resources can be accessed through the [organiza
 ### Mobile Meetings
 * [2023‐10‐25 Mobile Team Meeting 1](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9010%E2%80%9025-Mobile-Team-Meeting-1)
 ### DevOps Meetings
+
