@@ -27,7 +27,7 @@ The following are a list of functional and non-functional requirements that spec
 
 ###  Functional Requirements
 
-| NO   | REQUIREMENT                                                                                                                                        | STATE             |
+| NO   &nbsp;&nbsp;&nbsp;&nbsp;| REQUIREMENT                                                                                                                                        | STATE             |
 |------|----------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|
 | **F-1** | **Sign up / Login Requirements**| <ul><li>[ ] </li> |
 | F-1.1 | New members shall register with a unique username and password.                                                                                          | <ul><li>[ ] </li> |
