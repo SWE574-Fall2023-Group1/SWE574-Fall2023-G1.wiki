@@ -10,5 +10,5 @@
 	 	 1. login, popup
 	 3. Improved mobile mockup design of homepage. (Oğuz, Ayhan, Mert, Sadık)
 7. **Action Items:**
-	 1. Register page [#23](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1-mobile/issues/20) (Mert)
-	 1. Homepage [#21](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1-mobile/issues/20) (Mert)
+	 1. Register page [#23](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1-mobile/issues/23) (Mert)
+	 1. Homepage [#21](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1-mobile/issues/21) (Mert)
