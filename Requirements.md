@@ -38,21 +38,23 @@ The following are a list of functional and non-functional requirements that spec
 | F-2.3 | The system shall allow time entry in the form of decade, year, season, specific date and interval. Date information can consist of year and season as time info.                                                                                  | <ul><li>[ ] </li> |
 | F-2.4 | The system shall allow members to add tags to their memories.                                                                                                               | <ul><li>[ ] </li> |
 | F-2.5 | The system shall allow members to attach photos to their memories.                                                                                                          | <ul><li>[ ] </li> |
-| F-2.6 | The system shall allow members to like a memory.                                                                         | <ul><li>[ ] </li> |
-| F-2.7 | The system shall allow members to unlike a memory.                                              | <ul><li>[ ] </li> |
-| F-2.8 | The system shall allow members to edit their memories’ text content.                                                                 | <ul><li>[ ] </li> |
-| F-2.9  | The system shall allow members to comment on memories.                                                                                        | <ul><li>[ ] </li> |
-| F-2.10 | The system shall allow members to view memories individually.| <ul><li>[ ] </li> |
-| F-2.11 | The system shall recommend memories to members based on their activity.                                                                                                   | <ul><li>[ ] </li> |
-| F-2.12 | The system shall recommend following other members based on their activity.                                                                                                 | <ul><li>[ ] </li> |
-| F-2.13 | The system shall display memories from a specific location as a visual timeline.                                                                    | <ul><li>[ ] </li> |
-| F-2.14 | The system shall display memory locations on a map.                                                                                        | <ul><li>[ ] </li> |
+| F-2.6 | The system shall allow members to remove photos from their memories.                                                                                                          | <ul><li>[ ] </li> |
+| F-2.7 | The system shall allow members to like a memory.                                                                         | <ul><li>[ ] </li> |
+| F-2.8 | The system shall allow members to unlike a memory.                                              | <ul><li>[ ] </li> |
+| F-2.9 | The system shall allow members to edit their memories’ text content.                                                                 | <ul><li>[ ] </li> |
+| F-2.10  | The system shall allow members to comment on memories.                                                                                        | <ul><li>[ ] </li> |
+| F-2.11 | The system shall allow members to view memories individually.| <ul><li>[ ] </li> |
+| F-2.12 | The system shall recommend memories to members based on their activity.                                                                                                   | <ul><li>[ ] </li> |
+| F-2.13 | The system shall recommend following other members based on their activity.                                                                                                 | <ul><li>[ ] </li> |
+| F-2.14 | The system shall display memories from a specific location as a visual timeline.                                                                    | <ul><li>[ ] </li> |
+| F-2.15 | The system shall display memory locations on a map.                                                                                        | <ul><li>[ ] </li> |
 | **F-3** | **Profile Requirements**| <ul><li>[ ] </li> |
 | F-3.1 | The system shall allow members to add a profile photo to their profile.                                                                         | <ul><li>[ ] </li> |
 | F-3.2 | The system shall allow members to add a bio to their profile.                                                                                   | <ul><li>[ ] </li> |
 | F-3.3 | The system shall allow members to edit their profile photo.                                                                                         | <ul><li>[ ] </li> |
-| F-3.4 | The system shall allow members to edit their bio.                                                                                                    | <ul><li>[ ] </li> |
-| F-3.5 | The system shall allow members to see other members' profiles.                                                                                     | <ul><li>[ ] </li> |
+| F-3.4 | The system shall allow members to remove their profile photo.                                                                                         | <ul><li>[ ] </li> |
+| F-3.5 | The system shall allow members to edit their bio.                                                                                                    | <ul><li>[ ] </li> |
+| F-3.6 | The system shall allow members to see other members' profiles.                                                                                     | <ul><li>[ ] </li> |
 | **F-4** | **Following Other Members Requirements**| <ul><li>[ ] </li> |
 | F-4.1 | The system shall allow members to follow other members.| <ul><li>[ ] </li> |
 | F-4.2 | The system shall allow members to unfollow other members.| <ul><li>[ ] </li> |
