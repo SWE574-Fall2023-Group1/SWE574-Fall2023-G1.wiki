@@ -4,7 +4,7 @@ This wiki documents the team organization, project structure, resources and prog
 
 All the repositories and related resources can be accessed through the [organization page](https://github.com/SWE574-Fall2023-Group1), including the [mobile app repository](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1-mobile).
 
-# Contents
+# Wiki Contents
 
 ## [Project](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki)
 * [Home](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki)
@@ -35,17 +35,4 @@ All the repositories and related resources can be accessed through the [organiza
 * [Documents](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Documents)
 * [Research Notes](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Research-Notes)
 
-## Meeting Notes
-### General Meetings
-* [2023‐10‐02 Pre‐Kickoff Meeting](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9010%E2%80%9002-Pre%E2%80%90Kickoff-Meeting)
-* [2023‐10‐07 Pre‐Kickoff Meeting 2](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9010%E2%80%9007-Pre%E2%80%90Kickoff-Meeting-2)
-* [2023‐10‐14 Kickoff Meeting](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9010%E2%80%9014-Kickoff-Meeting)
-* [2023-10-16 Weekly Meeting 1](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9010%E2%80%9016-Weekly-Meeting-1)
-* [2023-10-22 Regular Meeting 1](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9010%E2%80%9022-Regular-Meeting-1)
-* [2023-10-23 Weekly Meeting 2](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9010%E2%80%9023-Weekly-Meeting-2)
-### Backend Meetings
-### Frontend Meetings
-* [2023-10-26 Frontend Meeting 1](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9010%E2%80%9026-Frontend-Meeting-1)
-### Mobile Meetings
-* [2023‐10‐25 Mobile Team Meeting 1](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9010%E2%80%9025-Mobile-Team-Meeting-1)
-### DevOps Meetings
+## [Meeting Notes](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Meeting-Notes)
