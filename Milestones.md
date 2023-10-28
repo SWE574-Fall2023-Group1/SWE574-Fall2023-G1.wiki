@@ -9,11 +9,11 @@ See instructions [here](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall202
   ###### Features:
   - [ ] Login
   - [ ] Signup
-  - [ ] Logout
+  - [ ] Logout (Web only)
   - [ ] Feed - Homepage
   - [ ] Profile Page (Web only)
   - [ ] Memory Creation (Web only)
-  - [ ] Memory Viewing
+  - [ ] Memory Viewing (Web only)
   ###### Content:
   - [ ] Web and Mobile App up and running
   - [ ] Milestone 1 Report 
