@@ -1,4 +1,4 @@
-The following are a list of functional and non-functional requirements that specify the application, including a glossary that defines important terminology. Note that these are subject to change at this stage.
+The followings are a list of functional and non-functional requirements that specify the application, including a glossary that defines important terminology. Note that these are subject to change at this stage.
 
 
 ###  Glossary
