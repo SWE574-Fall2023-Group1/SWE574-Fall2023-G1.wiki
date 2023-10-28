@@ -11,7 +11,7 @@ The following are a list of functional and non-functional requirements that spec
 
 - **System:** The application built by the team (web and mobile)
 
-- **Member:** Users registered on the system
+- **Member:** Users registered on the system, with their personal profile page
 
 - **New Member:** Users not registered on the system yet but willing to register
 
@@ -48,16 +48,16 @@ The following are a list of functional and non-functional requirements that spec
 | F-2.13 | The system shall display memories from a specific location as a visual timeline.                                                                    | <ul><li>[ ] </li> |
 | F-2.14 | The system shall display memory locations on a map.                                                                                        | <ul><li>[ ] </li> |
 | **F-3** | **Profile Requirements**| <ul><li>[ ] </li> |
-| F-3.1  | The system shall allow members to have a profile.                                                                                               | <ul><li>[ ] </li> |
-| F-3.2 | The system shall allow members to add a profile photo to their profile.                                                                         | <ul><li>[ ] </li> |
-| F-3.3 | The system shall allow members to add a bio to their profile.                                                                                   | <ul><li>[ ] </li> |
-| F-3.4 | The system shall allow members to edit their profile photo.                                                                                         | <ul><li>[ ] </li> |
-| F-3.5 | The system shall allow members to edit their bio.                                                                                                    | <ul><li>[ ] </li> |
-| F-3.6 | The system shall allow members to see other members' profiles.                                                                                     | <ul><li>[ ] </li> |
+| F-3.1 | The system shall allow members to add a profile photo to their profile.                                                                         | <ul><li>[ ] </li> |
+| F-3.2 | The system shall allow members to add a bio to their profile.                                                                                   | <ul><li>[ ] </li> |
+| F-3.3 | The system shall allow members to edit their profile photo.                                                                                         | <ul><li>[ ] </li> |
+| F-3.4 | The system shall allow members to edit their bio.                                                                                                    | <ul><li>[ ] </li> |
+| F-3.5 | The system shall allow members to see other members' profiles.                                                                                     | <ul><li>[ ] </li> |
 | **F-4** | **Following Other Members Requirements**| <ul><li>[ ] </li> |
 | F-4.1 | The system shall allow members to follow other members.| <ul><li>[ ] </li> |
 | F-4.2 | The system shall allow members to unfollow other members.| <ul><li>[ ] </li> |
 | F-4.3 | The system shall display activities by followed members.| <ul><li>[ ] </li> |
+| F-4.4 | When there is new activity, the system shall display notifications.| <ul><li>[ ] </li> |
 | **F-5** | **Search Requirements**| <ul><li>[ ] </li> |
 | F-5.1 | The system shall have a search function that filters meories.| <ul><li>[ ] </li> |
 | F-5.2 | The search function shall filter memories by title.                                                                                  | <ul><li>[ ] </li> |
