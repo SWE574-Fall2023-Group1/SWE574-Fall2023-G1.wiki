@@ -7,22 +7,22 @@ See instructions [here](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall202
 #### Deliverables
 
   ###### Features:
-  - [ ] Login
-  - [ ] Signup
-  - [ ] Logout (Web only)
-  - [ ] Feed - Homepage
-  - [ ] Profile Page (Web only)
-  - [ ] Memory Creation (Web only)
-  - [ ] Memory Viewing (Web only)
+  - [x] Login (+ Mobile)
+  - [x] Signup (+ Mobile)
+  - [x] Logout (+ Mobile)
+  - [x] Feed - Homepage (+ Mobile)
+  - [x] Profile Page
+  - [x] Memory Creation
+  - [x] Memory Viewing
+  - [x] Search
   ###### Content:
-  - [ ] Web and Mobile App up and running
-  - [ ] Milestone 1 Report 
-  - [ ] Presentation Materials
-  - [ ] Requirements
-  - [ ] User Stories
-  - [ ] Mockups (Mobile and Web)
-  - [ ] Conventions
-
+  - [x] Web and Mobile Release
+  - [x] Milestone 1 Report 
+  - [x] Requirements
+  - [x] User Scenarios
+  - [x] Mockups
+  - [x] Conventions
+  - [x] Plans
 ---
 ---
 ### Milestone 2
