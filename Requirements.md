@@ -61,7 +61,7 @@ The followings are a list of functional and non-functional requirements that spe
 | F-4.3 | The system shall display activities by followed members.| <ul><li>[ ] </li> |
 | F-4.4 | When there is new activity, the system shall display notifications.| <ul><li>[ ] </li> |
 | **F-5** | **Search Requirements**| <ul><li>[ ] </li> |
-| F-5.1 | The system shall have a search function that filters meories.| <ul><li>[ ] </li> |
+| F-5.1 | The system shall have a search function that filters memories.| <ul><li>[ ] </li> |
 | F-5.2 | The search function shall filter memories by title.                                                                                  | <ul><li>[ ] </li> |
 | F-5.3 | The search function shall filter memories by text content.                                                                           | <ul><li>[ ] </li> |
 | F-5.4 | The search function shall filter memories by location.                                                                                             | <ul><li>[ ] </li> |
