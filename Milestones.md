@@ -8,7 +8,7 @@ See instructions [here](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall202
 
   ###### Features:
   - [x] Login (+ Mobile)
-  - [x] Signup (+ Mobile)
+  - [x] Register (+ Mobile)
   - [x] Logout (+ Mobile)
   - [x] Feed - Homepage (+ Mobile)
   - [x] Profile Page
