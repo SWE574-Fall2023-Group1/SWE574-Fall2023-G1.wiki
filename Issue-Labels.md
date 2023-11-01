@@ -34,6 +34,8 @@ Relating to mobile
 Issue must be planned with due dates
 - [question](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/labels/question)
 Further information is requested
+- [release](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/labels/release)
+Relating to software releases
 - [testing](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/labels/testing)
 Relating to testing
 
