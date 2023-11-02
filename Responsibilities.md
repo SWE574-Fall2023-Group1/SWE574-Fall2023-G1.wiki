@@ -2,7 +2,7 @@
 |----------------|-------|-------|-------|-------|------|------|-------|
 | Communicator   |       |       |       |       |      | X    |       |
 | Wiki Editor    |   X   |       |       | X     |      |      |       |
-| Proofreader    |       |       |       | X     |      |      |       |
+| Proofreader    |       |       |       | X     |      |      |  X    |
 | Mockups        |   X   |       |       |       |      |  X   |       |
 | Diagrams       |       |       | X     |       |      |      |       |
 | Scenarios      | X     | X     | X     | X     | X    | X    | X     |
