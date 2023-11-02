@@ -8,7 +8,7 @@
 | Scenarios      | X     | X     | X     | X     | X    | X    | X     |
 | Frontend       | X     |       |       | X     |      | X    |       |
 | Backend        |       | X     | X     |       | X    |      | X     |
-| Dockerization  |       |       | X     |       | X    |      |       |
+| Dockerization  |       |       | X     |       |      |      |  X    |
 | Deployment     |       |       | X     |       |      |      | X     |
 | Mobile         |       | X     |       |       | X    |      | X     |
 | Testing        | X     | X     | X     | X     | X    | X    | X     |
