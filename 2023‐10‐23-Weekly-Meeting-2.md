@@ -3,7 +3,7 @@
 - **Modality:** 
 Face-to-Face BM A2
 - **Participants:** 
-Sadık, Deniz, Mert, Aykut, Oğuz, Caner
+Sadık, Deniz, Mert, Aykut, Oğuz, Caner, Ayhan
 - **Agenda:** 
 Class meeting, get feedback from professor for first milestone
 - **Note Taker:** 
