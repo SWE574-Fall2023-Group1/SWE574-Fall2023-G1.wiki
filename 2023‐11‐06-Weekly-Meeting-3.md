@@ -9,9 +9,11 @@ Class meeting, discuss goals for milestone 2
 - **Note Taker:** 
 Deniz
 - **Discussion & Progress:**
-  1. Reci
-  2. Deci
+  1. Decided to take new direction with mobile frontend design
+  2. Brainstormed ideas for map and radius visualization
 
 - **Action Items:**
-  1. Everybody
-  2. Arrange
+  1. Add to mobile and web mockups by 20 November (Deniz)
+  2. 
+
+- **UNDER CONSTRUCTION**
