@@ -124,7 +124,12 @@ feature/36-overall-code-refinement
 
 ### How to create a branch inside an issue
 
+<details>
+  <summary>Screenshots:</summary>
+
 ![image](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/assets/23168063/29a9d033-84ef-4be9-9b38-7e2f4dc0a22d)
+
+</details>
 
 https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/issues/36#issuecomment-1774143383
 
