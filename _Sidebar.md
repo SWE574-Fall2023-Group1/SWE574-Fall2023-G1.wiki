@@ -39,6 +39,7 @@
 * [2023-10-28 Regular Meeting 2](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9010%E2%80%9028-Regular-Meeting-2)
 * [2023-11-05 Regular Meeting 3](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9011%E2%80%9005-Regular-Meeting-3)
 * [2023-11-06 Weekly Meeting 3](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9011%E2%80%9006-Weekly-Meeting-3)
+* [2023‐11‐11 Regular Meeting 4](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9011%E2%80%9011-Regular-Meeting-4)
 ### Backend Meetings
 ### Frontend Meetings
 * [2023-10-26 Frontend Meeting 1](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9010%E2%80%9026-Frontend-Meeting-1)
