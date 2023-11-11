@@ -1,7 +1,7 @@
 * **Time:** 2023‐11‐11 Saturday 13:30
 * **Modality:** Discord
 * **Participants:** Caner, Ayhan, Aykut, Deniz, Mert
-* **Agenda:** Status info towards Milestone2
+* **Agenda:** TBA
 * **Note Taker:** Deniz
 * **Discussion & Progress:**
 	 1. Mo
