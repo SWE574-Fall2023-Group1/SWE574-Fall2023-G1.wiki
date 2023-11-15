@@ -29,7 +29,11 @@ See instructions [here](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall202
 
 Due Date:
 
-TBA
+#### Deliverables
+
+  ###### Features:
+  - [ ] Memory Creation (Mobile)
+  - [ ] Memory Viewing (Mobile)
 
 ---
 ---
