@@ -22,7 +22,7 @@ All the repositories and related resources can be accessed through the [organiza
 
 ## [Team Distribution](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Team-Members)
 * [Members](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Team-Members)
-* [Responsibilities](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Responsiblities)
+* [Responsibilities](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Responsibilities)
 * [Backend Team](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Backend-Team)
 * [Frontend Team](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Frontend-Team)
 * [Mobile Team](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Mobile-Team)
