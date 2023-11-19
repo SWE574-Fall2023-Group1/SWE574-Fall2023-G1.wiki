@@ -1,4 +1,4 @@
-## [Project](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki)
+## [Project]
 * [Home](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki)
 * [Conventions](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Conventions)
 * [Communication Plan](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Communication-Plan)
@@ -6,13 +6,13 @@
 * [Issue Labels](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Issue-Labels)
 * [Milestones](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Milestones)
 
-## [Design & Specifications](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki)
+## [Design & Specifications]
 * [Requirements](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Requirements)
 * [Mockups & Storyboards](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Mockups-and-Storyboards)
 * [User Scenarios](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/User-Scenarios)
 * [Diagrams](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Diagrams)
 
-## [Team Distribution](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Team-Members)
+## [Team Distribution]
 * [Members](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Team-Members)
 * [Responsibilities](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Responsibilities)
 * [Backend Team](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Backend-Team)
