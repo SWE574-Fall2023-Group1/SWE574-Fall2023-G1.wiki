@@ -5,8 +5,9 @@
 * **Note Taker:** Deniz
 * **Discussion & Progress:**
 	 1. Went over new mobile pages
-	 2. Discussed recommendation engine
+	 2. Discussed recommendation engine (new discussion page [#149](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/discussions/149)
 	 3. Discussed upcoming milestone and more frequent meetings
 * **Action Items:**
-	 1. Contribute to recommendation engine design / ideas by November 27
-	 2. Plan out new meeting during weekdays by November 27
+	 1. Contribute to recommendation engine design / ideas by November 27 (Backend Team)
+	 2. Plan out new meeting during weekdays by November 27 (Everyone)
+	 3. Hold frontend meeting and assign pages to members by November 22 (Frontend Team)
