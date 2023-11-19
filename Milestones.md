@@ -27,13 +27,20 @@ See instructions [here](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall202
 ---
 ### Milestone 2
 
-Due Date:
+Due Date: 27 November 2023 Monday (Presentation)
 
 #### Deliverables
 
   ###### Features:
   - [ ] Memory Creation (Mobile)
   - [ ] Memory Viewing (Mobile)
+  - [ ] Recommendation Engine (Web)
+  - [ ] New feature (Web) **(TBA)**
+  ###### Content:
+  - [ ] New User Scenarios
+  - [ ] Milestone 2 Report
+  - [ ] Completed Mockups
+  - [ ] Enhanced Frontend
 
 ---
 ---
