@@ -5,7 +5,7 @@
 * Progress presented during class on 30.10.2023
 ### Milestone 2 (TBA)
 * [Report] (TBA)
-* [Pre-Release](TBA)
+* [Pre-Release] (TBA)
 * Progress to be presented during class on 27.11.2023
 ### Milestone 3 (Final)
 TBA
