@@ -12,6 +12,7 @@ This page indexes all the meetings chronologically and by category. Feel free to
 * [2023-11-06 Weekly Meeting 3](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9011%E2%80%9006-Weekly-Meeting-3)
 * [2023‐11‐11 Regular Meeting 4](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9011%E2%80%9011-Regular-Meeting-4)
 * [2023-11-13 Weekly Meeting 4](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9011%E2%80%9013-Weekly-Meeting-4)
+* [2023-11-19 Regular Meeting 5](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9011%E2%80%9019-Regular-Meeting-5)
 ### Backend Meetings
 ### Frontend Meetings
 * [2023-10-26 Frontend Meeting 1](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9010%E2%80%9026-Frontend-Meeting-1)
