@@ -45,7 +45,7 @@
 	 1. Write new User Scenarios for our new mobile&web features. (Deniz)
 	 1. Check out Requirements due to actual improvements. (Deniz, Oğuz, Sadık)
 	 1. Create a new discussion topic on QA/Tester need in our SDLC. (Sadık)
-	 1. Create a user for the professor (username: uskudarli), login, and write the story below. (Deniz)
+	 1. In our app, create a user for the professor (username: uskudarli), login, and write the story below. (Deniz)
 
 ![image](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/assets/23168063/ea2f7e38-fe91-497b-829f-520456ac85aa)
 ![image](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/assets/23168063/8e345a3f-5851-4e27-835a-d80809b570dd)
