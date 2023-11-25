@@ -41,7 +41,10 @@
 	 	 	 * Doing: [mobile] Story detail
 	 2. Frontend meetings
 	 3. The professor's sample story (in the lecture discord)
-	 4. Local development environments and cross QA testers (especially in Pull-Request, namely code review, state)
+	 4. Cross QA testers
+	 	 * Need and motivation
+	 	 * Local development environments
+	 	 * especially in In-Review status
 	 5. Timeline and Recommendation details
 * **Action Items:**
 	 1. Ask the professor milestone-2 document template and create a new HackMD document which is addressed to [reports](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/tree/reports) branch again. (Deniz)
