@@ -17,16 +17,18 @@
 	 	 	 * Todo: [frontend] Story creation and search pages
 	 	 	 * will extend User Scenarios with our new mobile&web features
 	 	 * [**Caner**](https://github.com/ckertam)
-	 	 	 * Done: [backend] Activity stream (with new dimensions)
+	 	 	 * Done: [backend&frontend] Activity stream (with new dimensions)
 	 	 	 * Done: [frontend] Make location names editable [#152](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/issues/152)
 	 	 	 * Done: [devops] Profile photo issue on prod machine
 	 	 	 * Doing: [backend] Recommendation (ideas & initial implementations)
+	 	 	 * Todo: Create/List story requests&responses w/ mobile team 
 	 	 * [**Sadık**](https://github.com/sadikkuzu)
 	 	 	 * Done: [backend] Django log_level & debug management (new environment variables DJANGO_...) #124 #157
 	 	 	 * Done: [devops] Makefile scripts #120 #135 #158
 	 	 	 * Done: [devops] Dev->Main release #165 and profile photo issue on prod machine
 	 	 	 * Doing: [devops] Reduce docker image sizes
 	 	 	 * Todo: [backend] Research on vector databases
+	 	 	 * Todo: [mobile] Splash screen & Android app icon update
 	 	 * [**Ayhan**](https://github.com/ayhncvdr)
 	 	 	 * Done: [mobile] Map (point, line, polygon) is ok (even with circular area)
 	 	 	 * Doing: [mobile] Story creation
