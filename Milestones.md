@@ -29,6 +29,8 @@ See instructions [here](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall202
 
 Due Date: 4 December 2023 Monday (Presentation)
 
+See instructions [here](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/blob/reports/Documents/Customer_Milestone_2_Specification.pdf)
+
 #### Deliverables
 
   ###### Features:
