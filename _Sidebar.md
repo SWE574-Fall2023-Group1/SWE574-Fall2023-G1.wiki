@@ -27,6 +27,7 @@
 ## Knowledge Base
 * [Documents](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Documents)
 * [Research Notes](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Research-Notes)
+* [Local Frontend Dev Env](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Local-frontend-development-environment)
 
 ## [Meeting Notes](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Meeting-Notes)
 ### General Meetings
