@@ -3,4 +3,4 @@
 
 * [Group 1 Milestone 2 Report] (TBA)
 * [Pre-Release] (TBA)
-* Progress to be presented during class on 27.11.2023
+* Progress to be presented during class on 04.12.2023
