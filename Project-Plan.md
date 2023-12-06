@@ -1,1 +1,1 @@
-[Project Plan](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/blob/main/Documents/SWE574Group1ProjectPlan.xlsx)
+[Project Plan](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/blob/main/Documents/SWE574%20Group%201%20Project%20Plan.xlsx)
