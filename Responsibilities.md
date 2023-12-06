@@ -7,7 +7,7 @@
 | Diagrams       |       |       | X     |       |      |      |       |
 | Scenarios      | X     | X     | X     | X     | X    | X    | X     |
 | Presenter      |       |       | X     | X     | X    |      |       |
-| Frontend       |       |       | X     | X     | X    |      |       |
+| Frontend       |     X |       | X     |     X |      |   X  |       |
 | Backend        |       | X     | X     |       | X    |      | X     |
 | Dockerization  |       |       | X     |       |      |      |  X    |
 | Deployment     |       |       | X     |       |      |      | X     |
