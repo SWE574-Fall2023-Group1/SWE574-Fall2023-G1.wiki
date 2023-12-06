@@ -46,7 +46,6 @@ See instructions [here](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall202
   ###### Content:
   - [x] New User Scenarios
   - [x] Milestone 2 Report
-  - [ ] Completed Mockups
   - [x] Enhanced Frontend
 
 ---
