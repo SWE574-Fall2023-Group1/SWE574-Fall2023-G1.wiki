@@ -6,7 +6,7 @@
 | Mockups        |   X   |       |       |       |      |  X   |       |
 | Diagrams       |       |       | X     |       |      |      |       |
 | Scenarios      | X     | X     | X     | X     | X    | X    | X     |
-| Presenter      |       |       |       | X     |      |      |  X    |
+| Presenter      |       |       | X     | X     |      |      |       |
 | Frontend       |       |       | X     | X     | X    |      |       |
 | Backend        |       | X     | X     |       | X    |      | X     |
 | Dockerization  |       |       | X     |       |      |      |  X    |
