@@ -1,3 +1,5 @@
+This page documents the goals and deadlines for each customer milestone. To access the deliverables themselves, see the [Deliverables page](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Deliverables).
+
 ### Milestone 1
 
 Due Date: 30 October 2023 Monday (Presentation)
