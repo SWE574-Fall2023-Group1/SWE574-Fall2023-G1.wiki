@@ -34,18 +34,18 @@ See instructions [here](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall202
 #### Deliverables
 
   ###### Features:
-  - [ ] Memory Creation (Mobile)
-  - [ ] Memory Viewing (Mobile)
-  - [ ] Recommendation Engine (Web)
-  - [ ] Timeline (Web)
-  - [ ] Memory Editing (Web)
-  - [ ] Location Alias (Web)
-  - [ ] Rehauled Frontend (Web)
+  - [x] Memory Creation (Mobile)
+  - [x] Memory Viewing (Mobile)
+  - [x] Recommendation Engine (Web)
+  - [x] Timeline (Web)
+  - [x] Memory Editing (Web)
+  - [x] Location Alias (Web)
+  - [x] Rehauled Frontend (Web)
   ###### Content:
-  - [ ] New User Scenarios
-  - [ ] Milestone 2 Report
+  - [x] New User Scenarios
+  - [x] Milestone 2 Report
   - [ ] Completed Mockups
-  - [ ] Enhanced Frontend
+  - [x] Enhanced Frontend
 
 ---
 ---
