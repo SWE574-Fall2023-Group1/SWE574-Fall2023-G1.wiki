@@ -51,6 +51,7 @@ The followings are a list of functional and non-functional requirements that spe
 | F-2.16 | The system shall match tags to semantic categories.                                                                                                               | <ul><li>[ ] </li> |
 | F-2.17 | The system shall allow members to label semantic tags.                                                                                                               | <ul><li>[ ] </li> |
 | F-2.18 | The system shall allow members to edit their memories’ title, location, time and tags.                                                                 | <ul><li>[ ] </li> |
+| F-2.19 | The system shall allow members to edit their memories’ location names.                                                                 | <ul><li>[ ] </li> |
 | **F-3** | **Profile Requirements**| <ul><li>[ ] </li> |
 | F-3.1 | The system shall allow members to add a profile photo to their profile.                                                                         | <ul><li>[ ] </li> |
 | F-3.2 | The system shall allow members to add a bio to their profile.                                                                                   | <ul><li>[ ] </li> |
