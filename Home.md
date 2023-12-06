@@ -1,7 +1,3 @@
-[NEW! Download the 0.2.0-alpha APK here!](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/1-Download-APK)
-
-
-
 Welcome to the SWE574-Fall2023-G1 wiki!
 
 This wiki documents the team organization, project structure, resources and progress for Group 1's project. Use the sidebar to navigate the pages. Feel free to check out the [Issues page](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/issues) or the [Kanban board](https://github.com/orgs/SWE574-Fall2023-Group1/projects/1) to track progress.
