@@ -44,6 +44,7 @@
 	 	 * Login page scale issue [#163](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/issues/163) Aykut
 	 	 * Activity System Bug [#237](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/issues/237) Oğuz
 	 	 * Mobile Profile Page [#84](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1-mobile/issues/84) Mert
+	 	 * Recommendation v2 [#238](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/issues/238)
 	 3. Cross QA testers
 	 	 * Local development environments
 	 	 * especially in In-Review status
