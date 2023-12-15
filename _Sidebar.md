@@ -24,6 +24,7 @@
 ## [Deliverables](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Deliverables)
 * [Milestone 1](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Milestone-1-Deliverables)
 * [Milestone 2](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Milestone-2-Deliverables)
+* [Final Milestone](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Final-Milestone-Deliverables)
 
 ## Knowledge Base
 * [Documents](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Documents)
