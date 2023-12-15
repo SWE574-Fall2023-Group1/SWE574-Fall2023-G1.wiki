@@ -52,6 +52,22 @@ See instructions [here](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall202
 ---
 ### Milestone 3 (Final)
 
-Due Date:
+Due Date: 4 January 2024 Monday (Presentation)
 
-TBA
+
+See instructions [here](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/blob/main/Documents/swe574-Final_Project_Report.pdf)
+
+  ###### Features:
+  - [ ] Fully-Functional Recommendation Engine (Web)
+  - [ ] Improved Timeline (Web)
+  - [ ] Finalized Frontend (Web)
+  - [ ] User Profile (Mobile)
+  - [ ] Timeline (Mobile)
+  - [ ] Recommendations (Mobile)
+  - [ ] Activity Stream (Mobile)
+  ###### Content:
+  - [ ] New User Scenarios
+  - [ ] Final Project Report
+  - [ ] Design Diagrams
+  - [ ] Pre-recorded Video
+  - [ ] Test Results
