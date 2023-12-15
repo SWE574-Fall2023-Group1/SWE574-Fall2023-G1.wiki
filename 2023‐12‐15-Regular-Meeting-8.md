@@ -3,5 +3,5 @@
 * **Participants:** Ayhan, Aykut, Caner, Deniz, Mert, Oğuz, Sadık
 * **Agenda:** Discuss final milestone status and action plan
 * **Note Taker:** Deniz
-* **Discussion & Progress:**	
-* **Action Items:**
+* **Discussion & Progress:**	TBA
+* **Action Items:**   TBA
