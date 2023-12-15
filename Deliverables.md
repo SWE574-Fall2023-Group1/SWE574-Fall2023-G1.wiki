@@ -15,7 +15,7 @@
 * [Pre-Release 0.2.0-alpha](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/releases/tag/customer-milestone-2)
 * Progress presented during class on 04.12.2023
 
-### Milestone 3 (Final)
+### [Milestone 3 (Final)](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Final-Milestone-Deliverables)
 [![GitHub G1-milestone3 details](https://img.shields.io/github/milestones/progress/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/4?label=G1-milestone3)](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/milestone/4)
 [![GitHub G1-mobile-milestone3 details](https://img.shields.io/github/milestones/progress/SWE574-Fall2023-Group1/SWE574-Fall2023-G1-mobile/3?label=G1-mobile-milestone3)](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1-mobile/milestone/3)
 
