@@ -21,4 +21,5 @@
 
 * [Group 1 Milestone 3 Report](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/blob/main/final-deliverables/Group1-Final-Project-Report.md)
 * [Release v0.9] (TBA)
+* Demonstration Videos (TBA)
 * Progress to be presented during class on 04.01.2024
