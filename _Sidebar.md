@@ -12,7 +12,6 @@
 * [User Scenarios](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/User-Scenarios)
 * [Diagrams](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Diagrams)
 * [UAT Cases](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/UAT-Cases)
-* [Testing](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Testing)
 
 ## Team Distribution
 * [Members](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Team-Members)
@@ -31,6 +30,7 @@
 * [Documents](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Documents)
 * [Research Notes](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Research-Notes)
 * [Local Frontend Dev Env](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Local-frontend-development-environment)
+* [Testing](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Testing)
 
 ## [Meeting Notes](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Meeting-Notes)
 ### General Meetings
