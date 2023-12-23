@@ -1,6 +1,6 @@
 This is Group 1:
 
-- [Ayhan Çavdar](https://github.com/ayhncvdr)
+- [Ayhan Çavdar](https://github.com/ayhncvdr2)
 - [Aykut Kantaş](https://github.com/aykutkantas)
 - [Deniz Baran Aslan](https://github.com/dbaslan)
 - [Kemal Caner Ertam](https://github.com/ckertam)
