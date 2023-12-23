@@ -12,3 +12,9 @@ npm install
 npm run start
 
 ```
+
+Or, simply,
+
+```shell
+make local-frontend
+```
