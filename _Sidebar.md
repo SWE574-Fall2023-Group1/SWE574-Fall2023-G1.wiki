@@ -31,6 +31,7 @@
 * [Documents](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Documents)
 * [Research Notes](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Research-Notes)
 * [Local Frontend Dev Env](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Local-frontend-development-environment)
+* [Frontend Unit Test](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Frontend-Unit-Test-%E2%80%90-Local-Run)
 * [Testing](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Testing)
 
 ## [Meeting Notes](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Meeting-Notes)
