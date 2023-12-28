@@ -1,5 +1,4 @@
-# User Manual
----
+
 ## Website User Manual
 
 - When the user first clicks on the web url, he will see the landing page which has the memories logo.
