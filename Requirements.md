@@ -57,16 +57,15 @@ The followings are a list of functional and non-functional requirements that spe
 | F-3.5 | The system shall redirect user to the memory detail page when the user clicks on the activity box.                                                                                                 | <ul><li>[ ] </li> |
 | **F-4** | ➡️  **PROFILE REQUIREMENTS**| <ul><li>[ ] </li> |
 | F-4.1 | The system shall allow users to add a profile photo to their profile.                                                                         | <ul><li>[ ] </li> |
-| F-4.2 | The system shall allow users to add a bio to their profile.                                                                                   | <ul><li>[ ] </li> |
+| F-4.2 | The system shall allow users to add a biography to their profile.                                                                                   | <ul><li>[ ] </li> |
 | F-4.3 | The system shall allow users to edit their profile photo.                                                                                         | <ul><li>[ ] </li> |
 | F-3.4 | The system shall allow users to remove their profile photo.                                                                                         | <ul><li>[ ] </li> |
-| F-3.5 | The system shall allow users to edit their bio.                                                                                                    | <ul><li>[ ] </li> |
-| F-3.6 | The system shall allow users to see other members' profiles.                                                                                     | <ul><li>[ ] </li> |
+| F-3.5 | The system shall allow users to edit their biography.                                                                                                    | <ul><li>[ ] </li> |
+| F-3.6 | The system shall allow users to see other users' profiles.                                                                                     | <ul><li>[ ] </li> |
+| F-3.7 | The system shall display users' created memories.                                                                                     | <ul><li>[ ] </li> |
 | **F-4** | ➡️  **SOCIAL REQUIREMENTS**| <ul><li>[ ] </li> |
 | F-4.1 | The system shall allow users to follow other users.| <ul><li>[ ] </li> |
 | F-4.2 | The system shall allow users to unfollow other users.| <ul><li>[ ] </li> |
-| F-4.3 | The system shall display activities by followed users.| <ul><li>[ ] </li> |
-| F-4.4 | When there is new activity, the system shall display notifications.| <ul><li>[ ] </li> |
 | **F-5** | ➡️  **SEARCH REQUIREMENTS**| <ul><li>[ ] </li> |
 | F-5.1 | The system shall have a search function that filters memories.| <ul><li>[ ] </li> |
 | F-5.2 | The search function shall filter memories by title.                                                                                  | <ul><li>[ ] </li> |
