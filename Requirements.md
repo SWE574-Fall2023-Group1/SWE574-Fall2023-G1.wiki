@@ -11,9 +11,9 @@ The followings are a list of functional and non-functional requirements that spe
 
 - **System:** The application built by the team (web and mobile)
 
-- **Member:** Users registered on the system, with their personal profile page
+- **User:** Users registered on the system, with their personal profile page
 
-- **New Member:** Users not registered on the system yet but willing to register
+- **New User:** Users not registered on the system yet but willing to register
 
 - **Activity:** Likes, follows and new memories by a member
 
