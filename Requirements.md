@@ -115,6 +115,7 @@ The followings are a list of functional and non-functional requirements that spe
 | NF-14 | The project will be deployed on Google Cloud Platform .                                                                                        | <ul><li>[ ] </li> |
 | NF-15 | The system shall use Postgis for the database.                                                                                        | <ul><li>[ ] </li> |
 | NF-16 | The system must be dockerized.                                                                                        | <ul><li>[ ] </li> |
+| NF-17  | The system shall be available as a Mobile application.                                                                          | <ul><li>[ ] </li> |
 ---
 
 ### STRETCH GOALS
