@@ -30,12 +30,14 @@ The followings are a list of functional and non-functional requirements that spe
 | NO   &nbsp;&nbsp;&nbsp;&nbsp;| REQUIREMENT                                                                                                                                        | STATE             |
 |------|----------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|
 | **F-1** | ➡️  **SIGN UP / LOGIN REQUIREMENTS** | <ul><li>[ ] </li> |
-| F-1.1 | New members shall register with a unique username and password.                                                                                          | <ul><li>[ ] </li> |
-| F-1.2  | Members shall log in with their username and password.                                                                      | <ul><li>[ ] </li> |
+| F-1.1 | New users shall register with a unique username and password.                                                                                          | <ul><li>[ ] </li> |
+| F-1.2  | Users shall log in with their username and password.                                                                      | <ul><li>[ ] </li> |
+| F-1.3  | The system shall display warning notifications when the user uses wrong credentials while trying to login.                                                                      | <ul><li>[ ] </li> |
+| F-1.4  | The system shall display warning notifications when the user enters non-valid form inputs while registering.                                                                      | <ul><li>[ ] </li> |
 | **F-2** | ➡️  **MEMORY REQUIREMENTS**| <ul><li>[ ] </li> |
-| F-2.1  | The system shall allow members to create a memory.                                                                                           | <ul><li>[ ] </li> |                                                                                                          | <ul><li>[ ] </li> |
-| F-2.2 | The system shall require title, text, semantic tags, location and time for each new memory.                                                                                                                        | <ul><li>[ ] </li> |
-| F-2.3 | The system shall allow time entry in the form of decade, year, season, specific date and interval. Date information can consist of year and season as time info.                                                                                  | <ul><li>[ ] </li> |
+| F-2.1  | The system shall allow users to create a memory.                                                                                           | <ul><li>[ ] </li> |                                                                                                          | <ul><li>[ ] </li> |
+| F-2.2 | The system shall require title, text, semantic tags, location and date for each new memory.                                                                                                                        | <ul><li>[ ] </li> |
+| F-2.3 | The system shall allow date entry in the form of decade, year, season, specific date and interval.                                                                                  | <ul><li>[ ] </li> |
 | F-2.4 | The system shall allow members to add semantic tags to their memories.                                                                                                               | <ul><li>[ ] </li> |
 | F-2.5 | The system shall allow members to attach photos to their memories.                                                                                                          | <ul><li>[ ] </li> |
 | F-2.6 | The system shall allow members to remove photos from their memories.                                                                                                          | <ul><li>[ ] </li> |
