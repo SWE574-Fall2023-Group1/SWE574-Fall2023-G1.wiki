@@ -43,7 +43,7 @@ The followings are a list of functional and non-functional requirements that spe
 | F-2.6 | The system shall allow users to remove photos from their memories.                                                                                                          | <ul><li>[ ] </li> |
 | F-2.7 | The system shall allow users to like a memory.                                                                         | <ul><li>[ ] </li> |
 | F-2.8 | The system shall allow users to unlike a memory.                                              | <ul><li>[ ] </li> |
-| F-2.9 | The system shall allow users to edit their memories’ all content.                                                                 | <ul><li>[ ] </li> |
+| F-2.9 | The system shall allow users to edit their memories’ content.                                                                 | <ul><li>[ ] </li> |
 | F-2.10  | The system shall allow users to comment on memories.                                                                                        | <ul><li>[ ] </li> |
 | F-2.11 | The system shall allow users to view memories.| <ul><li>[ ] </li> |
 | F-2.12 | The system shall allow users to draw shapes on the map for location.| <ul><li>[ ] </li> |
@@ -51,6 +51,11 @@ The followings are a list of functional and non-functional requirements that spe
 | F-2.14 | The system shall allow users to label location names| <ul><li>[ ] </li> |
 | F-2.15 | The system shall allow users to see other's memories on feed page.| <ul><li>[ ] </li> |
 | F-2.16 | The system shall allow users to see followings' memories on feed page, if user clicks on "Followings Memories" button.| <ul><li>[ ] </li> |
+| F-2.17 | The system shall allow users to edit their memories’ title.                                                                 | <ul><li>[ ] </li> |
+| F-2.18 | The system shall allow users to edit their memories’ time.                                                                 | <ul><li>[ ] </li> |
+| F-2.19 | The system shall allow users to edit their memories’ tag.                                                                 | <ul><li>[ ] </li> |
+| F-2.20 | The system shall allow users to edit their memories’ tag label.                                                                 | <ul><li>[ ] </li> |
+| F-2.21 | The system shall allow users to edit their memories’ location.                                                                 | <ul><li>[ ] </li> |
 | **F-3** | ➡️  **RECOMMENDATION and ACTIVITY**| <ul><li>[ ] </li> |
 | F-3.1 | The system shall recommend memories to members based on their activity.                                                                                                   | <ul><li>[ ] </li> |
 | F-3.2 | The system shall recommend following other members based on their activity.                                                                                                 | <ul><li>[ ] </li> |
