@@ -71,24 +71,24 @@ The followings are a list of functional and non-functional requirements that spe
 | F-6.2 | The search function shall filter memories by title.                                                                                  | <ul><li>[ ] </li> |
 | F-6.4 | The search function shall filter memories by location.                                                                                             | <ul><li>[ ] </li> |
 | F-6.5 | The search function shall filter memories by location point with radius.                                                                  | <ul><li>[ ] </li> |
-| F-5.6 | The search function shall filter memories by specific date.                                                                                     | <ul><li>[ ] </li> |
-| F-5.7 | The search function shall filter memories by interval date.                                                                                    | <ul><li>[ ] </li> |
-| F-5.8 | The search function shall filter memories by year.                                                                                              | <ul><li>[ ] </li> |
-| F-5.9 | The search function shall filter memories by decade.                                                                                                     | <ul><li>[ ] </li> |
-| F-5.10 | The search function shall filter memories by username.                                                                                           | <ul><li>[ ] </li> |
-| F-5.11 | The search function shall filter memories by semantic tags.                                                                                                | <ul><li>[ ] </li> |
-| F-5.11 | The search function shall filter memories by semantic tags.                                                                                                | <ul><li>[ ] </li> |
-| F-5.11 | The search function shall filter memories by semantic tag label.                                                                                                | <ul><li>[ ] </li> |
-| F-5.13 | The search function shall sort results by memory date. | <ul><li>[ ] </li> |
-| F-5.14 | The search function shall sort results by creation date. | <ul><li>[ ] </li> |
-| F-5.15 | The system shall allow users to see search results as a list by creation date sorted | <ul><li>[ ] </li> |
-| F-5.16 | The system shall allow users to see search results as a timeline by memory date sorted | <ul><li>[ ] </li> |
-| F-5.17 | The system shall allow users to see search results as a timeline by sorting ascending and descending| <ul><li>[ ] </li> |
-| F-5.18 | the system shall redirect user to the timeline when the user clicks on the marker on the map.| <ul><li>[ ] </li> |
-| F-5.19 | The system shall redirect user to the memory detail page when the user clicks on the memory boxes on the timeline.| <ul><li>[ ] </li> |
-| F-5.20 | On the timeline page, the system shall display a photo if there is any on the memory box| <ul><li>[ ] </li> |
-| F-5.21 | The system shall allow users to scroll horizontally on the timeline| <ul><li>[ ] </li> |
-| F-5.22 | The system shall display the searched location name on the timeline page| <ul><li>[ ] </li> |
+| F-6.6 | The search function shall filter memories by specific date.                                                                                     | <ul><li>[ ] </li> |
+| F-6.7 | The search function shall filter memories by interval date.                                                                                    | <ul><li>[ ] </li> |
+| F-6.8 | The search function shall filter memories by year.                                                                                              | <ul><li>[ ] </li> |
+| F-6.9 | The search function shall filter memories by decade.                                                                                                     | <ul><li>[ ] </li> |
+| F-6.10 | The search function shall filter memories by username.                                                                                           | <ul><li>[ ] </li> |
+| F-6.11 | The search function shall filter memories by semantic tags.                                                                                                | <ul><li>[ ] </li> |
+| F-6.12 | The search function shall filter memories by semantic tags.                                                                                                | <ul><li>[ ] </li> |
+| F-6.13 | The search function shall filter memories by semantic tag label.                                                                                                | <ul><li>[ ] </li> |
+| F-6.14 | The search function shall sort results by memory date. | <ul><li>[ ] </li> |
+| F-6.15 | The search function shall sort results by creation date. | <ul><li>[ ] </li> |
+| F-6.16 | The system shall allow users to see search results as a list by creation date sorted | <ul><li>[ ] </li> |
+| F-6.17 | The system shall allow users to see search results as a timeline by memory date sorted | <ul><li>[ ] </li> |
+| F-6.18 | The system shall allow users to see search results as a timeline by sorting ascending and descending| <ul><li>[ ] </li> |
+| F-6.19 | the system shall redirect user to the timeline when the user clicks on the marker on the map.| <ul><li>[ ] </li> |
+| F-6.20 | The system shall redirect user to the memory detail page when the user clicks on the memory boxes on the timeline.| <ul><li>[ ] </li> |
+| F-6.21 | On the timeline page, the system shall display a photo if there is any on the memory box| <ul><li>[ ] </li> |
+| F-6.22 | The system shall allow users to scroll horizontally on the timeline| <ul><li>[ ] </li> |
+| F-6.23 | The system shall display the searched location name on the timeline page| <ul><li>[ ] </li> |
 
 ---
 
