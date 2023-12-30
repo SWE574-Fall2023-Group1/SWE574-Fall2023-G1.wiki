@@ -96,16 +96,21 @@ The followings are a list of functional and non-functional requirements that spe
 | NO   | REQUIREMENT                                                                                                                                        | STATE             |
 |------|----------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|
 | NF-1  | The system shall be available as an Android application.                                                                       | <ul><li>[ ] </li> |
-| NF-2  | The system shall be available as a web application.                                                                          | <ul><li>[ ] </li> |
+| NF-2  | The system shall be available as a Web application.                                                                          | <ul><li>[ ] </li> |
 | NF-3 | The system shall support web browsers such as Google Chrome, Microsoft Edge, and Mozilla Firefox.                                                   | <ul><li>[ ] </li> |
 | NF-4 | The system shall be available in English.                                                                                              | <ul><li>[ ] </li> |
 | NF-5 | The system shall have at least 99% uptime.                                                                                                         | <ul><li>[ ] </li> |
 | NF-6 | The system shall respond in under 5 seconds when there is a new request.                                                                       | <ul><li>[ ] </li> |
-| NF-7 | The system shall present high security protocols for GDPR and member account protection.                                                             | <ul><li>[ ] </li> |
-| NF-8 | The system shall perform without failure in 98% of memory entries for three weeks.                                                                | <ul><li>[ ] </li> |
-| NF-9 | The mean time to restore the system (MTTRS) following a memory entry failure shall not be greater than 5 minutes.                                    | <ul><li>[ ] </li> |
-| NF-10 | The error rate of creating a new memory shall not exceed 10%.                                                                                        | <ul><li>[ ] </li> |
-
+| NF-7 | The system shall perform without failure in 98% of memory entries for three weeks.                                                                | <ul><li>[ ] </li> |
+| NF-8 | The mean time to restore the system (MTTRS) following a memory entry failure shall not be greater than 5 minutes.                                    | <ul><li>[ ] </li> |
+| NF-9 | The error rate of creating a new memory shall not exceed 10%.                                                                                        | <ul><li>[ ] </li> |
+| NF-10 | The system shall be integrated with WikiData for the semantic tags.                                                                                        | <ul><li>[ ] </li> |
+| NF-11 | The mobile app shall be written Flutter - Dart.                                                                                        | <ul><li>[ ] </li> |
+| NF-12 | The backend of the website shall be written with Django- Python.                                                                                        | <ul><li>[ ] </li> |
+| NF-13 | The frontend of the website shall be written with React-JavaScript.                                                                                        | <ul><li>[ ] </li> |
+| NF-14 | The project will be deployed on Google Cloud Platform .                                                                                        | <ul><li>[ ] </li> |
+| NF-15 | The system shall use Postgis for the database.                                                                                        | <ul><li>[ ] </li> |
+| NF-16 | The system must be dockerized.                                                                                        | <ul><li>[ ] </li> |
 ---
 
 ### STRETCH GOALS
