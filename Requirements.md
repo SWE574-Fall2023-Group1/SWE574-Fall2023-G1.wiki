@@ -60,7 +60,7 @@ The followings are a list of functional and non-functional requirements that spe
 | F-3.4 | The system shall allow members to remove their profile photo.                                                                                         | <ul><li>[ ] </li> |
 | F-3.5 | The system shall allow members to edit their bio.                                                                                                    | <ul><li>[ ] </li> |
 | F-3.6 | The system shall allow members to see other members' profiles.                                                                                     | <ul><li>[ ] </li> |
-| **F-4** | ➡️  **Following Other Members Requirements**| <ul><li>[ ] </li> |
+| **F-4** | ➡️  **SOCIAL REQUIREMENTS**| <ul><li>[ ] </li> |
 | F-4.1 | The system shall allow members to follow other members.| <ul><li>[ ] </li> |
 | F-4.2 | The system shall allow members to unfollow other members.| <ul><li>[ ] </li> |
 | F-4.3 | The system shall display activities by followed members.| <ul><li>[ ] </li> |
@@ -84,7 +84,7 @@ The followings are a list of functional and non-functional requirements that spe
 
 ---
 
-### Non-Functional Requirements
+### NON-FUNCTIONAL REQUIREMENTS
 | NO   | REQUIREMENT                                                                                                                                        | STATE             |
 |------|----------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|
 | NF-1  | The system shall be available as an Android application.                                                                       | <ul><li>[ ] </li> |
@@ -100,17 +100,17 @@ The followings are a list of functional and non-functional requirements that spe
 
 ---
 
-### Stretch Goals
+### STRETCH GOALS
 
 These are "nice to have" requirements that will be implemented if all the other requirements are met beforehand.
 
 | NO   | REQUIREMENT                                                                                                                                        | STATE             |
 |------|----------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|
-| **S-1**  | **Functional**                                                                       | <ul><li>[ ] </li> |
+| **S-1**  | **FUNCTIONAL**                                                                       | <ul><li>[ ] </li> |
 | S-1.1  | The system shall allow members to share posted memories through e-mail.                                                                       | <ul><li>[ ] </li> |
 | S-1.2  | The system shall allow members to reblog other members' memories.                                                                          | <ul><li>[ ] </li> |
 | S-1.3  | When there is new activity, the system shall send push notifications to members.                                                                          | <ul><li>[ ] </li> |
-| **S-2**  | **Non-Functional**                                                                       | <ul><li>[ ] </li> |
+| **S-2**  | **NON-FUNCTIONAL**                                                                       | <ul><li>[ ] </li> |
 | S-2.1 | The system shall provide text to speech support for accessibility.                                                   | <ul><li>[ ] </li> |
 | S-2.2 | The system shall provide high contrast text for accessibility.                                                                                               | <ul><li>[ ] </li> |
 | S-2.3 | The system shall have dark mode support.                                                                                                           | <ul><li>[ ] </li> |
