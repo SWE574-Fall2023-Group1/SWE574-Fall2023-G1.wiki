@@ -88,10 +88,7 @@ The followings are a list of functional and non-functional requirements that spe
 | F-5.19 | The system shall redirect user to the memory detail page when the user clicks on the memory boxes on the timeline.| <ul><li>[ ] </li> |
 | F-5.20 | On the timeline page, the system shall display a photo if there is any on the memory box| <ul><li>[ ] </li> |
 | F-5.21 | The system shall allow users to scroll horizontally on the timeline| <ul><li>[ ] </li> |
-
-
-
-
+| F-5.22 | The system shall display the searched location name on the timeline page| <ul><li>[ ] </li> |
 
 ---
 
