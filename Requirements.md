@@ -78,16 +78,14 @@ The followings are a list of functional and non-functional requirements that spe
 | F-6.10 | The search function shall filter memories by username.                                                                                           | <ul><li>[ ] </li> |
 | F-6.11 | The search function shall filter memories by semantic tags.                                                                                                | <ul><li>[ ] </li> |
 | F-6.12 | The search function shall filter memories by semantic tag label.                                                                                                | <ul><li>[ ] </li> |
-| F-6.13 | The search function shall sort results by memory date. | <ul><li>[ ] </li> |
-| F-6.14 | The search function shall sort results by creation date. | <ul><li>[ ] </li> |
-| F-6.15 | The system shall allow users to see search results as a list by creation date sorted | <ul><li>[ ] </li> |
-| F-6.16 | The system shall allow users to see search results as a timeline by memory date sorted | <ul><li>[ ] </li> |
-| F-6.17 | The system shall allow users to see search results as a timeline by sorting ascending and descending| <ul><li>[ ] </li> |
-| F-6.18 | the system shall redirect user to the timeline when the user clicks on the marker on the map.| <ul><li>[ ] </li> |
-| F-6.19 | The system shall redirect user to the memory detail page when the user clicks on the memory boxes on the timeline.| <ul><li>[ ] </li> |
-| F-6.21 | On the timeline page, the system shall display a photo if there is any on the memory box| <ul><li>[ ] </li> |
-| F-6.22 | The system shall allow users to scroll horizontally on the timeline| <ul><li>[ ] </li> |
-| F-6.23 | The system shall display the searched location name on the timeline page| <ul><li>[ ] </li> |
+| F-6.13 | The system shall allow users to see search results as a list by creation date sorted | <ul><li>[ ] </li> |
+| F-6.14 | The system shall allow users to see search results as a timeline by memory date sorted | <ul><li>[ ] </li> |
+| F-6.15 | The system shall allow users to see search results as a timeline by sorting ascending and descending| <ul><li>[ ] </li> |
+| F-6.16 | the system shall redirect user to the timeline when the user clicks on the marker on the map.| <ul><li>[ ] </li> |
+| F-6.17 | The system shall redirect user to the memory detail page when the user clicks on the memory boxes on the timeline.| <ul><li>[ ] </li> |
+| F-6.18 | On the timeline page, the system shall display a photo if there is any on the memory box| <ul><li>[ ] </li> |
+| F-6.19 | The system shall allow users to scroll horizontally on the timeline| <ul><li>[ ] </li> |
+| F-6.20 | The system shall display the searched location name on the timeline page| <ul><li>[ ] </li> |
 
 ---
 
