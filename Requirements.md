@@ -49,6 +49,8 @@ The followings are a list of functional and non-functional requirements that spe
 | F-2.12 | The system shall allow users to draw shapes on the map for location.| <ul><li>[ ] </li> |
 | F-2.13 | The system shall allow users to label semantic tags.| <ul><li>[ ] </li> |
 | F-2.14 | The system shall allow users to label location names| <ul><li>[ ] </li> |
+| F-2.15 | The system shall allow users to see other's memories on feed page.| <ul><li>[ ] </li> |
+| F-2.16 | The system shall allow users to see followings' memories on feed page, if user clicks on "Followings Memories" button.| <ul><li>[ ] </li> |
 | **F-3** | ➡️  **RECOMMENDATION and ACTIVITY**| <ul><li>[ ] </li> |
 | F-3.1 | The system shall recommend memories to members based on their activity.                                                                                                   | <ul><li>[ ] </li> |
 | F-3.2 | The system shall recommend following other members based on their activity.                                                                                                 | <ul><li>[ ] </li> |
