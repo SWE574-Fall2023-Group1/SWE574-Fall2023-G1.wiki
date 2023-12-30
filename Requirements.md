@@ -38,18 +38,22 @@ The followings are a list of functional and non-functional requirements that spe
 | F-2.1  | The system shall allow users to create a memory.                                                                                           | <ul><li>[ ] </li> |                                                                                                          | <ul><li>[ ] </li> |
 | F-2.2 | The system shall require title, text, semantic tags, location and date for each new memory.                                                                                                                        | <ul><li>[ ] </li> |
 | F-2.3 | The system shall allow date entry in the form of decade, year, season, specific date and interval.                                                                                  | <ul><li>[ ] </li> |
-| F-2.4 | The system shall allow members to add semantic tags to their memories.                                                                                                               | <ul><li>[ ] </li> |
-| F-2.5 | The system shall allow members to attach photos to their memories.                                                                                                          | <ul><li>[ ] </li> |
-| F-2.6 | The system shall allow members to remove photos from their memories.                                                                                                          | <ul><li>[ ] </li> |
-| F-2.7 | The system shall allow members to like a memory.                                                                         | <ul><li>[ ] </li> |
-| F-2.8 | The system shall allow members to unlike a memory.                                              | <ul><li>[ ] </li> |
-| F-2.9 | The system shall allow members to edit their memories’ all content.                                                                 | <ul><li>[ ] </li> |
-| F-2.10  | The system shall allow members to comment on memories.                                                                                        | <ul><li>[ ] </li> |
-| F-2.11 | The system shall allow members to view memories individually.| <ul><li>[ ] </li> |
-| **F-3** | ➡️  **RECOMMENDATION**| <ul><li>[ ] </li> |
-| F-2.12 | The system shall recommend memories to members based on their activity.                                                                                                   | <ul><li>[ ] </li> |
-| F-2.13 | The system shall recommend following other members based on their activity.                                                                                                 | <ul><li>[ ] </li> |
-| F-2.14 | The system shall display memories from a specific location as a visual timeline.                                                                    | <ul><li>[ ] </li> |
+| F-2.4 | The system shall allow users to add semantic tags to their memories.                                                                                                               | <ul><li>[ ] </li> |
+| F-2.5 | The system shall allow users to add photos to their memories.                                                                                                          | <ul><li>[ ] </li> |
+| F-2.6 | The system shall allow users to remove photos from their memories.                                                                                                          | <ul><li>[ ] </li> |
+| F-2.7 | The system shall allow users to like a memory.                                                                         | <ul><li>[ ] </li> |
+| F-2.8 | The system shall allow users to unlike a memory.                                              | <ul><li>[ ] </li> |
+| F-2.9 | The system shall allow users to edit their memories’ all content.                                                                 | <ul><li>[ ] </li> |
+| F-2.10  | The system shall allow users to comment on memories.                                                                                        | <ul><li>[ ] </li> |
+| F-2.11 | The system shall allow users to view memories.| <ul><li>[ ] </li> |
+| F-2.12 | The system shall allow users to draw shapes on the map for location.| <ul><li>[ ] </li> |
+| F-2.13 | The system shall allow users to label semantic tags.| <ul><li>[ ] </li> |
+| F-2.14 | The system shall allow users to label location names| <ul><li>[ ] </li> |
+
+| **F-3** | ➡️  **RECOMMENDATION and ACTIVITY**| <ul><li>[ ] </li> |
+| F-3.1 | The system shall recommend memories to members based on their activity.                                                                                                   | <ul><li>[ ] </li> |
+| F-3.2 | The system shall recommend following other members based on their activity.                                                                                                 | <ul><li>[ ] </li> |
+| F-2.14 | The system shall display memories from a specific location .                                                                    | <ul><li>[ ] </li> |
 | F-2.15 | The system shall display memory locations on a map.                                                                                        | <ul><li>[ ] </li> |
 | F-2.16 | The system shall match tags to semantic categories.                                                                                                               | <ul><li>[ ] </li> |
 | F-2.17 | The system shall allow members to label semantic tags.                                                                                                               | <ul><li>[ ] </li> |
