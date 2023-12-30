@@ -59,26 +59,26 @@ The followings are a list of functional and non-functional requirements that spe
 | F-4.1 | The system shall allow users to add a profile photo to their profile.                                                                         | <ul><li>[ ] </li> |
 | F-4.2 | The system shall allow users to add a biography to their profile.                                                                                   | <ul><li>[ ] </li> |
 | F-4.3 | The system shall allow users to edit their profile photo.                                                                                         | <ul><li>[ ] </li> |
-| F-3.4 | The system shall allow users to remove their profile photo.                                                                                         | <ul><li>[ ] </li> |
-| F-3.5 | The system shall allow users to edit their biography.                                                                                                    | <ul><li>[ ] </li> |
-| F-3.6 | The system shall allow users to see other users' profiles.                                                                                     | <ul><li>[ ] </li> |
-| F-3.7 | The system shall display users' created memories.                                                                                     | <ul><li>[ ] </li> |
-| **F-4** | ➡️  **SOCIAL REQUIREMENTS**| <ul><li>[ ] </li> |
-| F-4.1 | The system shall allow users to follow other users.| <ul><li>[ ] </li> |
-| F-4.2 | The system shall allow users to unfollow other users.| <ul><li>[ ] </li> |
-| **F-5** | ➡️  **SEARCH REQUIREMENTS**| <ul><li>[ ] </li> |
-| F-5.1 | The system shall have a search function that filters memories.| <ul><li>[ ] </li> |
-| F-5.2 | The search function shall filter memories by title.                                                                                  | <ul><li>[ ] </li> |
-| F-5.3 | The search function shall filter memories by text content.                                                                           | <ul><li>[ ] </li> |
-| F-5.4 | The search function shall filter memories by location.                                                                                             | <ul><li>[ ] </li> |
-| F-5.5 | The search function shall filter memories by location radius.                                                                  | <ul><li>[ ] </li> |
+| F-4.4 | The system shall allow users to remove their profile photo.                                                                                         | <ul><li>[ ] </li> |
+| F-4.5 | The system shall allow users to edit their biography.                                                                                                    | <ul><li>[ ] </li> |
+| F-4.6 | The system shall allow users to see other users' profiles.                                                                                     | <ul><li>[ ] </li> |
+| F-4.7 | The system shall display users' created memories.                                                                                     | <ul><li>[ ] </li> |
+| **F-5** | ➡️  **SOCIAL REQUIREMENTS**| <ul><li>[ ] </li> |
+| F-5.1 | The system shall allow users to follow other users.| <ul><li>[ ] </li> |
+| F-5.2 | The system shall allow users to unfollow other users.| <ul><li>[ ] </li> |
+| **F-6** | ➡️  **SEARCH REQUIREMENTS**| <ul><li>[ ] </li> |
+| F-6.1 | The system shall have a search function that filters memories.| <ul><li>[ ] </li> |
+| F-6.2 | The search function shall filter memories by title.                                                                                  | <ul><li>[ ] </li> |
+| F-6.4 | The search function shall filter memories by location.                                                                                             | <ul><li>[ ] </li> |
+| F-6.5 | The search function shall filter memories by location point with radius.                                                                  | <ul><li>[ ] </li> |
 | F-5.6 | The search function shall filter memories by specific date.                                                                                     | <ul><li>[ ] </li> |
 | F-5.7 | The search function shall filter memories by interval date.                                                                                    | <ul><li>[ ] </li> |
 | F-5.8 | The search function shall filter memories by year.                                                                                              | <ul><li>[ ] </li> |
 | F-5.9 | The search function shall filter memories by decade.                                                                                                     | <ul><li>[ ] </li> |
 | F-5.10 | The search function shall filter memories by username.                                                                                           | <ul><li>[ ] </li> |
-| F-5.11 | The search function shall filter memories by tag.                                                                                                | <ul><li>[ ] </li> |
-| F-5.12 | The search function shall sort results alphabetically by title. | <ul><li>[ ] </li> |
+| F-5.11 | The search function shall filter memories by semantic tags.                                                                                                | <ul><li>[ ] </li> |
+| F-5.11 | The search function shall filter memories by semantic tags.                                                                                                | <ul><li>[ ] </li> |
+| F-5.11 | The search function shall filter memories by semantic tag label.                                                                                                | <ul><li>[ ] </li> |
 | F-5.13 | The search function shall sort results by memory date. | <ul><li>[ ] </li> |
 | F-5.14 | The search function shall sort results by creation date. | <ul><li>[ ] </li> |
 | F-5.15 | The search function shall sort results by location. | <ul><li>[ ] </li> |
