@@ -93,7 +93,6 @@ The followings are a list of functional and non-functional requirements that spe
 | F-6.18 | On the timeline page, the system shall display a photo if there is any on the memory box| <ul><li>[ ] </li> |
 | F-6.19 | The system shall allow users to scroll horizontally on the timeline| <ul><li>[ ] </li> |
 | F-6.20 | The system shall display the searched location name on the timeline page| <ul><li>[ ] </li> |
-
 ---
 
 ### NON-FUNCTIONAL REQUIREMENTS
@@ -116,6 +115,9 @@ The followings are a list of functional and non-functional requirements that spe
 | NF-15 | The system shall use Postgis for the database.                                                                                        | <ul><li>[ ] </li> |
 | NF-16 | The system must be dockerized.                                                                                        | <ul><li>[ ] </li> |
 | NF-17  | The system shall be available as a Mobile application.                                                                          | <ul><li>[ ] </li> |
+| NF-18  | The system shall has unit tests on backend application.                                                                          | <ul><li>[ ] </li> |
+| NF-19  | The system shall has unit tests on web application.                                                                          | <ul><li>[ ] </li> |
+| NF-20  | The system shall has unit tests on mobile application.                                                                          | <ul><li>[ ] </li> |
 ---
 
 ### STRETCH GOALS
