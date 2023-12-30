@@ -81,6 +81,17 @@ The followings are a list of functional and non-functional requirements that spe
 | F-5.11 | The search function shall filter memories by semantic tag label.                                                                                                | <ul><li>[ ] </li> |
 | F-5.13 | The search function shall sort results by memory date. | <ul><li>[ ] </li> |
 | F-5.14 | The search function shall sort results by creation date. | <ul><li>[ ] </li> |
+| F-5.15 | The system shall allow users to see search results as a list by creation date sorted | <ul><li>[ ] </li> |
+| F-5.16 | The system shall allow users to see search results as a timeline by memory date sorted | <ul><li>[ ] </li> |
+| F-5.17 | The system shall allow users to see search results as a timeline by sorting ascending and descending| <ul><li>[ ] </li> |
+| F-5.18 | the system shall redirect user to the timeline when the user clicks on the marker on the map.| <ul><li>[ ] </li> |
+| F-5.19 | The system shall redirect user to the memory detail page when the user clicks on the memory boxes on the timeline.| <ul><li>[ ] </li> |
+| F-5.20 | On the timeline page, the system shall display a photo if there is any on the memory box| <ul><li>[ ] </li> |
+| F-5.21 | The system shall allow users to scroll horizontally on the timeline| <ul><li>[ ] </li> |
+
+
+
+
 
 ---
 
