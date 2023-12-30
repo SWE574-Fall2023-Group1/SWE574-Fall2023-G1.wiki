@@ -81,7 +81,6 @@ The followings are a list of functional and non-functional requirements that spe
 | F-5.11 | The search function shall filter memories by semantic tag label.                                                                                                | <ul><li>[ ] </li> |
 | F-5.13 | The search function shall sort results by memory date. | <ul><li>[ ] </li> |
 | F-5.14 | The search function shall sort results by creation date. | <ul><li>[ ] </li> |
-| F-5.15 | The search function shall sort results by location. | <ul><li>[ ] </li> |
 
 ---
 
