@@ -52,23 +52,20 @@ The followings are a list of functional and non-functional requirements that spe
 | **F-3** | ➡️  **RECOMMENDATION and ACTIVITY**| <ul><li>[ ] </li> |
 | F-3.1 | The system shall recommend memories to members based on their activity.                                                                                                   | <ul><li>[ ] </li> |
 | F-3.2 | The system shall recommend following other members based on their activity.                                                                                                 | <ul><li>[ ] </li> |
-| F-2.14 | The system shall display memories from a specific location.                                                                    | <ul><li>[ ] </li> |
-| F-2.15 | The system shall display memory locations on a map.                                                                                        | <ul><li>[ ] </li> |
-| F-2.16 | The system shall match tags to semantic categories.                                                                                                               | <ul><li>[ ] </li> |
-| F-2.17 | The system shall allow members to label semantic tags.                                                                                                               | <ul><li>[ ] </li> |
-| F-2.18 | The system shall allow members to edit their memories’ title, location, time and tags.                                                                 | <ul><li>[ ] </li> |
-| F-2.19 | The system shall allow members to edit their memories’ location names.                                                                 | <ul><li>[ ] </li> |
-| **F-3** | ➡️  **PROFILE REQUIREMENTS**| <ul><li>[ ] </li> |
-| F-3.1 | The system shall allow members to add a profile photo to their profile.                                                                         | <ul><li>[ ] </li> |
-| F-3.2 | The system shall allow members to add a bio to their profile.                                                                                   | <ul><li>[ ] </li> |
-| F-3.3 | The system shall allow members to edit their profile photo.                                                                                         | <ul><li>[ ] </li> |
-| F-3.4 | The system shall allow members to remove their profile photo.                                                                                         | <ul><li>[ ] </li> |
-| F-3.5 | The system shall allow members to edit their bio.                                                                                                    | <ul><li>[ ] </li> |
-| F-3.6 | The system shall allow members to see other members' profiles.                                                                                     | <ul><li>[ ] </li> |
+| F-3.3 | The system shall display activities of the followed users.                                                                                                 | <ul><li>[ ] </li> |
+| F-3.4 | Activities shall be sorted by the type such as, like unlike, follow, comment.                                                                                                 | <ul><li>[ ] </li> |
+| F-3.5 | The system shall redirect user to the memory detail page when the user clicks on the activity box.                                                                                                 | <ul><li>[ ] </li> |
+| **F-4** | ➡️  **PROFILE REQUIREMENTS**| <ul><li>[ ] </li> |
+| F-4.1 | The system shall allow users to add a profile photo to their profile.                                                                         | <ul><li>[ ] </li> |
+| F-4.2 | The system shall allow users to add a bio to their profile.                                                                                   | <ul><li>[ ] </li> |
+| F-4.3 | The system shall allow users to edit their profile photo.                                                                                         | <ul><li>[ ] </li> |
+| F-3.4 | The system shall allow users to remove their profile photo.                                                                                         | <ul><li>[ ] </li> |
+| F-3.5 | The system shall allow users to edit their bio.                                                                                                    | <ul><li>[ ] </li> |
+| F-3.6 | The system shall allow users to see other members' profiles.                                                                                     | <ul><li>[ ] </li> |
 | **F-4** | ➡️  **SOCIAL REQUIREMENTS**| <ul><li>[ ] </li> |
-| F-4.1 | The system shall allow members to follow other members.| <ul><li>[ ] </li> |
-| F-4.2 | The system shall allow members to unfollow other members.| <ul><li>[ ] </li> |
-| F-4.3 | The system shall display activities by followed members.| <ul><li>[ ] </li> |
+| F-4.1 | The system shall allow users to follow other users.| <ul><li>[ ] </li> |
+| F-4.2 | The system shall allow users to unfollow other users.| <ul><li>[ ] </li> |
+| F-4.3 | The system shall display activities by followed users.| <ul><li>[ ] </li> |
 | F-4.4 | When there is new activity, the system shall display notifications.| <ul><li>[ ] </li> |
 | **F-5** | ➡️  **SEARCH REQUIREMENTS**| <ul><li>[ ] </li> |
 | F-5.1 | The system shall have a search function that filters memories.| <ul><li>[ ] </li> |
