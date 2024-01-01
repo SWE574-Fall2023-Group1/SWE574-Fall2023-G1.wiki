@@ -3,12 +3,12 @@
 |      User       |           |     Location         |
 +-----------------+           +----------------------+
 | id: int         |1          | id: int              |
-| username: str   |------------| name: str            |
+| username: str   |-----------| name: str            |
 | email: str      |           | point: PointField    |
 | creation_date:  |           | line: LineStringField|
 |   DateTimeField |           | polygon: PolygonField|
-| biography: str  |           | circle: PointField  |
-| profile_photo:  |           | radius: DecimalField|
+| biography: str  |           | circle: PointField   |
+| profile_photo:  |           | radius: DecimalField |
 |   ImageField    |           +----------------------+
 | followers: M2M  |
 +-----------------+1
@@ -19,7 +19,7 @@
 |   StoryImage    |
 +-----------------+
 | id: int         |
-| image: ImageField|
+| image:ImageField|
 +-----------------+
               1
               |
@@ -41,14 +41,14 @@
 |     Story       |           |     Comment          |
 +-----------------+           +----------------------+
 | id: int         |1          | id: int              |
-| author: FK(User)|------------| comment_author: FK   |
+| author: FK(User)|-----------| comment_author: FK   |
 | title: str      |           |   User               |
 | content:        |           | story: FK(Story)     |
 |   RichTextField |           | text: TextField      |
 | creation_date:  |           | date: DateTimeField  |
 |   DateTimeField |           +----------------------+
 | story_tags: M2M |
-| location_ids: M2M|
+| location_ids:M2M|
 | date_type: str  |
 | season_name: str|
 | start_year: int |
@@ -72,8 +72,8 @@
 |     Token       |
 +-----------------+
 | user: 1to1 FK   |
-| token: str       |
-| expires_at:      |
+| token: str      |
+| expires_at:     |
 |   DateTimeField |
 +-----------------+
               1
