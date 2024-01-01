@@ -21,9 +21,12 @@ This page indexes all the meetings chronologically and by category. Feel free to
 * [2023‐12‐15 Regular Meeting 8](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9012%E2%80%9015-Regular-Meeting-8)
 * [2023‐12‐18 Weekly Meeting 7](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9012%E2%80%9018-Weekly-Meeting-7)
 ### Backend Meetings
+* [2023-12-09 Backend Meeting](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9012%E2%80%9009-Backend-Meeting)
+* [2023-12-10 Backend Meeting](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9012%E2%80%9010-Backend-Meeting)
 ### Frontend Meetings
 * [2023-10-26 Frontend Meeting 1](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9010%E2%80%9026-Frontend-Meeting-1)
 ### Mobile Meetings
 * [2023‐10‐25 Mobile Team Meeting 1](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9010%E2%80%9025-Mobile-Team-Meeting-1)
 * [2023‐10‐28 Mobile Team Meeting 2](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2023%E2%80%9010%E2%80%9028-Mobile-Team-Meeting-2)
 ### DevOps Meetings
+* [2024-01-01 DevOps Meeting](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/2024%E2%80%9001%E2%80%9001-DevOps-Meeting)
