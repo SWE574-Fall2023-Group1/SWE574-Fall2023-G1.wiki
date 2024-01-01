@@ -2,7 +2,7 @@
 * **Modality:** Discord
 * **Participants:** Ayhan, Aykut, Caner, Deniz, Mert, Oğuz, Sadık
 * **Agenda:** Discuss final milestone status and action plan
-* **Note Taker:** Deniz
+* **Note Taker:** Sadık
 * **Discussion & Progress:**
 	 1. Caner will open new tasks about
 	 	 * timeline
