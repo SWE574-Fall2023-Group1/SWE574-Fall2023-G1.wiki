@@ -18,7 +18,6 @@
 	 2. Deniz is volunteer for remaining frontend tasks.
 	 3. Ayhan mentioned the necessity of the demo video record.
 	 4. Sadık suggested that UATs can be done in PRs' code review.
-
 * **Action Items:**
 	 1. Check out [Requirements](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Requirements) due to actual improvements.
 	 1. Let's finish everything upon Dec 25th.
