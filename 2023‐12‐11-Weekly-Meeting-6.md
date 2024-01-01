@@ -5,7 +5,7 @@
 * **Note Taker:** Deniz
 * **Discussion & Progress:**
 	 1. Presented parts of web frontend and mobile app to professor, got feedback
-     2. Discussed how to improve timeline feature
+	 2. Discussed how to improve timeline feature
 * **Action Items:**
 	 1. Rehaul web frontend before final presentation (Frontend Team)
 	 1. Implement story creation and viewing before final presentation (Mobile Team)
