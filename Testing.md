@@ -3,6 +3,7 @@
 ---
 
 #### Mobile
+![image](https://hackmd.io/_uploads/Syz1-rx_T.png)
 
 https://swe574-fall2023-group1.github.io/mobile-test-coverage/
 
