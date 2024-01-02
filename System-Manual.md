@@ -60,9 +60,9 @@ The following UML diagram illustrates the system's current architecture. Further
 | id: int         |
 | image: ImageField|
 +-----------------+
-        1
-        |
-        M
+
+
+
 +-----------------+
 |      Tag        |
 +-----------------+
