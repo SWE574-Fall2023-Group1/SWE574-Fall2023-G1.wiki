@@ -54,12 +54,12 @@ The following UML diagram illustrates the system's current architecture. Further
 
 
         
-+-----------------+
-|   StoryImage    |
-+-----------------+
-| id: int         |
++------------------+
+|   StoryImage     |
++------------------+
+| id: int          |
 | image: ImageField|
-+-----------------+
++------------------+
 
 
 
