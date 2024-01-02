@@ -13,7 +13,7 @@
 * [Diagrams](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Diagrams)
 * [System Manual](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/System-Manual)
 * [UAT Cases](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/UAT-Cases)
-* [Web User Manual](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/User-Manual)
+* [Web User Manual](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Web-User-Manual)
 * [Mobile User Manual](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Mobile-User-Manuel)
 
 ## Team Distribution
