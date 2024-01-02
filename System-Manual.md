@@ -39,13 +39,13 @@ The following UML diagram illustrates the system's current architecture. Further
 +-----------------+           +----------------------+
 |      User       |           |     Location         |
 +-----------------+           +----------------------+
-| id: int         |1          | id: int              |
-| username: str   |-----------| name: str            |
+| id: int         |           | id: int              |
+| username: str   |           | name: str            |
 | email: str      |           | point: PointField    |
 | creation_date:  |           | line: LineStringField|
 |   DateTimeField |           | polygon: PolygonField|
-| biography: str  |           | circle: PointField  |
-| profile_photo:  |           | radius: DecimalField|
+| biography: str  |           | circle: PointField   |
+| profile_photo:  |           | radius: DecimalField |
 |   ImageField    |           +----------------------+
 | followers: M2M  |
 +-----------------+
