@@ -19,6 +19,7 @@ All the repositories and related resources can be accessed through the [organiza
 * [Mockups & Storyboards](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Mockups-and-Storyboards)
 * [User Scenarios](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/User-Scenarios)
 * [Diagrams](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Diagrams)
+* [System Manual](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/System-Manual)
 * [UAT Cases](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/UAT-Cases)
 * [User Manual](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/User-Manual)
 
