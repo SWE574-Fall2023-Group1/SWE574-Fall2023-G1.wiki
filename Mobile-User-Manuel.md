@@ -16,12 +16,16 @@
 - An Existing user can log in their account by entering the correct username and password.
 - If any of the username and password is wrong, the system will display a pop-up message to the user.
 
+![Screenshot_1704226601](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/assets/22095755/1fb6937b-7642-40b6-8fd2-3dfdd017baff)
+
 ## Homepage
 
 - The Homepage welcomes the user after successful login.
 - On the homepage user can see all memories that have been created by other users.
 - Title, author, time and location information are shown.
 - User can tap on a memory to see its detail.
+
+![feed](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/assets/22095755/b31e4780-8c0d-40b0-a341-3b754be0afde)
 
 ## Profile Page
 
@@ -90,10 +94,8 @@ After successfully filling all the mandatory input fields, you can create the me
 
 ## Edit Memory
 
-![image](https:# Mobile User Manual
 
-- When a user runs the app for the first time, they will see the landing page which has the Memories logo.
-  ![Screenshot_1704226601](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/assets/22095755/1fb6937b-7642-40b6-8fd2-3dfdd017baff)
+
 
 ## Activity Stream
 
