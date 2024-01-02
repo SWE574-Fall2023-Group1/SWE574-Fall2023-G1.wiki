@@ -1,5 +1,5 @@
-- When a user runs the app for the first time, they will see the landing page which has the Memories logo.
-  ![Screenshot_1704226601](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/assets/22095755/1fb6937b-7642-40b6-8fd2-3dfdd017baff)
+When a user runs the app for the first time, they will see the landing page which has the Memories logo.
+![Screenshot_1704226601](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/assets/22095755/1fb6937b-7642-40b6-8fd2-3dfdd017baff)
 
 ## Register
 
@@ -94,8 +94,25 @@ After successfully filling all the mandatory input fields, you can create the me
 
 ## Edit Memory
 
+On the Edit Memory page, input fields are pre-filled with the details of the memory that the user wishes to modify.
 
+### Editing Memories
 
+Users have the flexibility to edit their stories as many times as they like. This allows them to refine and update their memories whenever necessary.
+
+### Updating a Memory
+
+Once the user has finished editing, all they need to do is click on the "Update Memory" button. This action will save the changes made to the memory.
+
+### Redirect to Memory Detail Page
+
+After successfully updating the memory, the user will be automatically redirected to the memory detail page of the edited memory. Here, they can review the updated information and ensure that the changes have been applied.
+
+![image](https://hackmd.io/_uploads/HyqqXQgua.png)
+![image](https://hackmd.io/_uploads/SJ0f77xd6.png)
+![image](https://hackmd.io/_uploads/Syh4XXl_a.png)
+![image](https://hackmd.io/_uploads/Byyv7Qe_a.png)
+![image](https://hackmd.io/_uploads/HkYPXQedT.png)
 
 ## Activity Stream
 
