@@ -1,5 +1,7 @@
 This software is **dockerized** and **deployed**.
 
+The project is ready and deployed on a GCP Virtual Machine. Also, one can clone the main branch of the repository. By the help of dockerization one can run the whole project locally. When deploying the project with docker the project creates 3 different containers for backend, frontend and database.
+
 Project dockerization is orchestrated by docker-compose 3.7 version.
 After dockerization there are 3 containers we have.
 * Backend Container:
