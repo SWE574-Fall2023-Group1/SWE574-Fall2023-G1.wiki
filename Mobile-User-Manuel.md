@@ -1,5 +1,3 @@
-# Mobile User Manual
-
 - When a user runs the app for the first time, they will see the landing page which has the Memories logo.
   ![Screenshot_1704226601](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/assets/22095755/1fb6937b-7642-40b6-8fd2-3dfdd017baff)
 
