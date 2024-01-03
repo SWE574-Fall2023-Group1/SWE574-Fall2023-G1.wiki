@@ -18,7 +18,7 @@ https://swe574-fall2023-group1.github.io/mobile-test-coverage/
 
 #### Frontend
 
-https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Frontend-Unit-Test-%E2%80%90-Local-Run
+[Frontend Unit Test ‐ Local Run](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Frontend-Unit-Test-%E2%80%90-Local-Run)
 
 
 <a href="https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/actions" target=_blank>CI Test Pipeline - Frontend</a><br/>
