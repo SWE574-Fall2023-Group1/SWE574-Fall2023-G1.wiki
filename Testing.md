@@ -3,11 +3,11 @@
 ---
 
 #### Mobile
-![image](https://hackmd.io/_uploads/Syz1-rx_T.png)
+![mobile](https://hackmd.io/_uploads/Syz1-rx_T.png)
 
 https://swe574-fall2023-group1.github.io/mobile-test-coverage/
 
-<a href="https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1-mobile/actions/workflows/test_apk.yml" target=_blank>CI Test Pipeline</a><br/>
+<a href="https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1-mobile/actions/workflows/test_apk.yml" target=_blank>CI Test Pipeline - Mobile</a><br/>
 
   <details>
   <summary>Mobile code coverage report</summary>
@@ -22,7 +22,7 @@ https://swe574-fall2023-group1.github.io/mobile-test-coverage/
 https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Frontend-Unit-Test-%E2%80%90-Local-Run
 
 
-<a href="https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/actions" target=_blank>CI Test Pipeline</a><br/>
+<a href="https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/actions" target=_blank>CI Test Pipeline - Frontend</a><br/>
 
   <details>
   <summary>Frontend code coverage report</summary>
@@ -32,6 +32,8 @@ https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Frontend-Unit-
 ---
 
 #### Backend
+
+[CI Test Pipeline - Backend](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/actions/workflows/ci-backend.yml)
 
 <details>
   <summary>Backend code coverage report</summary>
