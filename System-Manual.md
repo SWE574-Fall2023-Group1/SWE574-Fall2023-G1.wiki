@@ -53,5 +53,5 @@ make up
 
 The following UML diagram illustrates the system's current architecture. Further diagrams will be made available as changes are made to the system.
 
+![SWE574 Group1 UML drawio (1)](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/assets/78985396/a6b5d96b-f935-4f52-87c6-8095d378c0c9)
 
-![SWE574 Group1 UML drawio](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/assets/78985396/743443f7-a9b7-4a13-8145-798935b42d15)
