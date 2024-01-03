@@ -16,7 +16,7 @@ All the repositories and related resources can be accessed through the [organiza
 
 ## [Design & Specifications](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki)
 * [Requirements](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Requirements)
-* [Mockups & Storyboards](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Mockups-and-Storyboards)
+* [Mockups](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Mockups-and-Storyboards)
 * [User Scenarios](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/User-Scenarios)
 * [Diagrams](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Diagrams)
 * [System Manual](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/System-Manual)
@@ -41,6 +41,7 @@ All the repositories and related resources can be accessed through the [organiza
 * [Documents](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Documents)
 * [Research Notes](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Research-Notes)
 * [Local Frontend Dev Env](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Local-frontend-development-environment)
+* [Frontend Unit Tests](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Frontend-Unit-Test-%E2%80%90-Local-Run)
 * [Testing](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Testing)
 
 ## [Meeting Notes](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Meeting-Notes)
