@@ -12,7 +12,7 @@
 | Diagrams | DONE | [Wiki](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Diagrams) |
 | Test Reports | DONE | [Wiki](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Testing) |
 | User Scenarios | DONE | [Wiki](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/User-Scenarios) |
-| Web User manual | DONE | [Wiki](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Web-User-Manual)
-| Mobile User manual | DONE | [Wiki](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Mobile-User-Manuel)
+| Web User Manual | DONE | [Wiki](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Web-User-Manual)
+| Mobile User Manual | DONE | [Wiki](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Mobile-User-Manuel)
 
 Progress to be presented during class on 04.01.2024
