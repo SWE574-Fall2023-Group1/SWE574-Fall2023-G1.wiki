@@ -28,3 +28,12 @@ https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Frontend-Unit-
   <summary>Frontend code coverage report</summary>
 <img src="https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/assets/23168063/8a909a8e-d3d5-4615-b172-17fe28318767" />
 </details>
+
+---
+
+#### Backend
+
+<details>
+  <summary>Backend code coverage report</summary>
+<img src="https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/assets/23168063/43134430-3336-4256-a2c2-58a32285ae65" />
+</details>
