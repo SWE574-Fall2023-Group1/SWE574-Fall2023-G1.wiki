@@ -58,16 +58,16 @@ Due Date: 4 January 2024 Monday (Presentation)
 See instructions [here](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/blob/main/Documents/swe574-Final_Project_Report.pdf)
 
   ###### Features:
-  - [ ] Fully-Functional Recommendation Engine (Web)
-  - [ ] Improved Timeline (Web)
-  - [ ] Finalized Frontend (Web)
-  - [ ] User Profile (Mobile)
-  - [ ] Timeline (Mobile)
-  - [ ] Recommendations (Mobile)
-  - [ ] Activity Stream (Mobile)
+  - [x] Fully-Functional Recommendation Engine (Web)
+  - [x] Improved Timeline (Web)
+  - [x] Finalized Frontend (Web)
+  - [x] User Profile (Mobile)
+  - [x] Timeline (Mobile)
+  - [x] Recommendations (Mobile)
+  - [x] Activity Stream (Mobile)
   ###### Content:
-  - [ ] New User Scenarios
-  - [ ] Final Project Report
-  - [ ] Design Diagrams
-  - [ ] Pre-recorded Video
-  - [ ] Test Results
+  - [x] New User Scenarios
+  - [x] Final Project Report
+  - [x] Design Diagrams
+  - [x] Pre-recorded Video
+  - [x] Test Results
