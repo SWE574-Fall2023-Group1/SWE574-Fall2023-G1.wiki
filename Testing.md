@@ -34,7 +34,7 @@ https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/wiki/Frontend-Unit-
 
 [CI Test Pipeline - Backend](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1/actions/workflows/ci-backend.yml)
 
-The coverage in authentication.py functions.py recomFunctions.py is a little bit low. Because, they are not directly API or Model related. So, we only test them manually if we need to test them. Also, we put some warning logs to keep tracking them easily for possible issues. For views.py part we have some unused API Views for us to test backend or take action directly. So this is why the views.py file has a low rate of coverage. 
+The coverage in `authentication.py` `functions.py` `recomFunctions.py` is a little bit low. Because, they are not directly API or Model related. So, we only test them manually if we need to test them. Also, we put some warning logs to keep tracking them easily for possible issues. For `views.py` part we have some unused API Views for us to test backend or take action directly. So this is why the `views.py` file has a low rate of coverage. 
 
 <details>
   <summary>Backend code coverage report</summary>
